@@ -1,0 +1,742 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Great Collaborations — an exhibition</title>
+<meta name="claude:search" content="Great Collaborations — a presenter-led, scroll-controlled story for PMs on collaborating with designers: the street photo, the relationship check and four characters, resolving vs discovering, remotes and the Assisted Journey, FigJam high-five, Share principles, Milestones, feedback, New Coke, Content Evaluator, the desire path, constraints, leadership reviews, cheat-code, Two minds. One product.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gochi+Hand&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,500;0,600;0,700;0,800;1,700;1,800&display=swap">
+<style>
+
+*{box-sizing:border-box}
+html{overscroll-behavior:none}
+html,body{margin:0;background:#fff}
+body{font-family:'Bricolage Grotesque',system-ui,sans-serif;color:#16130F;-webkit-font-smoothing:antialiased}
+img{display:block}
+p{margin:0}
+.sc{position:relative}
+.stg{position:sticky;top:0;height:100vh;height:100svh;margin-bottom:-100vh;margin-bottom:-100svh;overflow:hidden;transition:background-color .8s ease;z-index:1}
+.snap{position:absolute;left:0;width:1px;height:100vh;height:100svh;scroll-snap-align:start;scroll-snap-stop:always;pointer-events:none}
+.cv{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform:translate(-50%,-50%) scale(var(--k,.5));transform-origin:50% 50%}
+.cv .ab,.cv .mo{position:absolute;margin:0}
+.o{opacity:0;pointer-events:none;transition:opacity .6s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
+.o.on{opacity:1;pointer-events:auto;transition-delay:var(--d,0s)}
+.full{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.up{transform:translateY(28px)}.up.on{transform:none}
+.zm{transform:scale(.93)}.zm.on{transform:none}
+.pop{transform:scale(.4)}.pop.on{transform:none;transition:opacity .4s ease,transform .6s cubic-bezier(.2,1.6,.4,1)}
+.land{transform:scale(1.08)}.land.on{transform:none;transition:opacity .9s ease,transform 2.4s cubic-bezier(.2,.8,.2,1)}
+.rise{transform:translateY(105%)}.rise.on{transform:none;transition:opacity .3s,transform 1s cubic-bezier(.2,1.1,.3,1)}
+.peek{transform:translate(60px,40px) rotate(8deg)}.peek.on{transform:none;transition:opacity .4s .5s,transform .8s cubic-bezier(.2,1.4,.4,1) .5s}
+.mo{transition:left 1s cubic-bezier(.65,0,.25,1),top 1s cubic-bezier(.65,0,.25,1),width 1s cubic-bezier(.65,0,.25,1),height 1s cubic-bezier(.65,0,.25,1),border-radius 1s ease,opacity .7s ease,transform 1s cubic-bezier(.65,0,.25,1),background-color .8s ease,border-color .8s}
+img.mo{object-fit:fill}
+.draw path{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.1s ease .2s}
+.on .draw path,.draw.on path{stroke-dashoffset:0}
+.bar{transition:translate 1.2s cubic-bezier(.65,0,.25,1),opacity .6s}
+.dp path{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 2.6s cubic-bezier(.5,0,.3,1),opacity .6s}
+.dp .plan{stroke:#fff;stroke-width:9}
+.dp .walk{stroke:#C00000;stroke-width:15}
+.dp{transition:opacity .6s}
+.shadowt{text-shadow:0 4px 28px #000a}
+.qlink{cursor:pointer}
+
+/* ---- conversation scenes: ink, grain, comic bubbles ---- */
+.k-c .stg{background:#141110}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.16;mix-blend-mode:screen;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.k-c .stg::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,transparent 55%,#000a 100%)}
+.k-c .cv img{filter:grayscale(1) contrast(1.12)}
+.k-c .cv .pnl img{filter:grayscale(.15) contrast(1.05)}
+.bb{position:absolute;background:#FFFDF8;color:#141110;border:5px solid #141110;border-radius:44px;padding:26px 34px 30px;font-family:'Gochi Hand',cursive;line-height:1.12;box-shadow:12px 12px 0 var(--sh,#C00000)}
+.bb::after{content:"";position:absolute;width:44px;height:44px;background:#FFFDF8;border:5px solid #141110;border-top:0;border-left:0;bottom:-26px;transform:rotate(45deg) skew(12deg,12deg)}
+.bb.t-bl::after{left:70px}.bb.t-br::after{right:70px}
+.bb .who{display:block;font:700 18px Inter;letter-spacing:.16em;text-transform:uppercase;color:#C00000;margin-bottom:8px}
+.type .wd{opacity:0;transition:opacity .2s}
+.on .type .wd{opacity:1;transition-delay:calc(var(--d,0s) + .25s + var(--i)*65ms)}
+.cbox{position:absolute;background:#F2E9DC;color:#141110;border:4px solid #141110;padding:16px 24px;font:italic 400 30px/1.3 Inter;box-shadow:8px 8px 0 #000}
+.pnl{position:absolute;border:7px solid #F2E9DC;border-radius:4px;overflow:hidden;box-shadow:14px 14px 0 #000;background:#211d1a}
+.hl{font-family:'Gochi Hand',cursive;color:#FFF7F2;line-height:1;margin:0}
+.mark path{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .9s cubic-bezier(.6,0,.3,1)}
+.mark.on path{stroke-dashoffset:0;transition-delay:var(--d,0s)}
+.k-c .stg{transition:none}
+
+/* ---- type system ---- */
+.dsp{font-family:'Bricolage Grotesque',system-ui,sans-serif;font-weight:800;letter-spacing:-.025em;line-height:1;font-variation-settings:"opsz" 96;margin:0}
+.xl{letter-spacing:-.045em}
+.sub{font-family:'Bricolage Grotesque',sans-serif;font-weight:500;letter-spacing:.01em}
+.body{font-family:'Bricolage Grotesque',sans-serif;font-weight:400;line-height:1.38;font-variation-settings:"opsz" 14;margin:0}
+.note,.hand{font-family:'Gochi Hand',cursive;line-height:1.12;margin:0}
+.url{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;color:#fff}
+.lab2{font-family:'Gochi Hand',cursive;font-size:40px;color:#1C2FB0;margin:0 0 6px}
+.tag{font-family:'Gochi Hand',cursive;font-size:46px;color:#fff;background:#C00000;padding:4px 22px 8px;border-radius:4px;box-shadow:6px 6px 0 #16130F;rotate:-2deg}
+.scrap{font-family:'Gochi Hand',cursive;font-size:44px;color:#fff;background:#C00000;padding:8px 24px 12px;border-radius:3px;box-shadow:8px 8px 0 rgba(22,19,15,.9);white-space:nowrap}
+.wk{font-family:'Bricolage Grotesque',sans-serif;font-size:24px;color:#8A817A;text-align:center;margin:0}
+.kr{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:40px;margin:0}
+.rwk{background:#C00000;color:#fff;border-radius:6px;display:grid;place-items:center;font:600 30px 'Gochi Hand',cursive}
+.bar{background:#D9D4CE;border-radius:6px}
+.ghost{border:3px dashed #D9D4CE;border-radius:6px}
+.chcard{overflow:hidden}
+.chcard .chbg{position:absolute;inset:0;background:#C00000}
+.chcard img{position:absolute;left:50%;bottom:0;height:92%;width:auto;translate:-50% 0;filter:grayscale(1) contrast(1.1)}
+.ride{transform:translateX(70%) rotate(4deg)}.ride.on{transform:none;transition:opacity .4s,transform 1.3s cubic-bezier(.2,1,.3,1)}
+.spin{animation:spin 160s linear infinite}@keyframes spin{to{rotate:360deg}}
+.reveal{clip-path:inset(0 100% 0 0)}.reveal.on{clip-path:inset(0 0 0 0);transition:clip-path 1.8s cubic-bezier(.65,0,.25,1) .4s,opacity .3s}
+.ticks{display:flex;gap:40px;align-items:center;font:600 44px 'Bricolage Grotesque',sans-serif}
+.ticks i{font-style:normal;color:#B5ADA6}
+.tk{display:flex;gap:14px;align-items:center;opacity:.15;transition:opacity .5s}.tk b{color:#2E7D32}
+.ticks.on .tk{opacity:1;transition-delay:var(--d)}
+.nrow{left:120px;width:1680px;display:flex;align-items:baseline;justify-content:space-between;border-top:2px solid rgba(255,255,255,.35);padding-top:30px}
+.morph{font:800 150px/1 'Bricolage Grotesque',sans-serif;letter-spacing:-.03em;margin:0}
+.morph .w{display:inline-grid;vertical-align:bottom}
+.morph .w span{grid-area:1/1;justify-self:end;transition:opacity .7s,transform .8s cubic-bezier(.65,0,.25,1)}
+.morph .t{opacity:0;transform:translateY(50%);color:#C00000}
+.bb{font-family:'Gochi Hand',cursive}
+.bb .who{font:700 20px 'Bricolage Grotesque',sans-serif;letter-spacing:.04em;text-transform:none;color:#C00000}
+.cbox{font:italic 400 32px/1.3 'Bricolage Grotesque',sans-serif}
+.k-c .cv img{filter:grayscale(1) contrast(1.15)}
+.k-c .cv .pnl img{filter:none}
+
+.lt2{font-family:Inter,Arial,sans-serif;font-weight:400;margin:0;color:#000}
+.pj{font-family:'Plus Jakarta Sans',sans-serif;font-style:italic;font-weight:800;letter-spacing:-.01em;margin:0}
+.rc{transition:opacity .6s,transform .7s cubic-bezier(.2,.8,.2,1)}
+.rcard2{position:absolute;left:0;top:0;width:480px;height:620px;background:#fff;border:4px solid #E4E0DB;border-radius:6px;display:grid;place-items:center;transition:border-color .5s}
+.rcard2 img{max-height:500px;max-width:380px;width:auto;height:auto;mix-blend-mode:multiply}
+.rl{position:absolute;left:24px;top:16px;font:800 48px 'Bricolage Grotesque',sans-serif}
+.sticky2{width:220px;height:200px;border-radius:4px;padding:34px 26px;box-shadow:10px 10px 0 rgba(0,0,0,.22)}
+.sticky2 i{display:block;height:10px;border-radius:5px;background:rgba(60,50,10,.28);margin:0 0 20px;width:100%}
+.cur2{width:46px;height:46px;transition:left 1.2s cubic-bezier(.65,0,.25,1),top 1.2s cubic-bezier(.65,0,.25,1),opacity .6s;z-index:5}
+.cur2 span{position:absolute;left:36px;top:40px;color:#fff;font:600 24px 'Bricolage Grotesque',sans-serif;padding:4px 14px;border-radius:6px;white-space:nowrap}
+.cast{clip-path:inset(-420px -80px 0 -80px)}
+.cast img{position:absolute;max-width:none}
+.castl{font:500 24px 'Bricolage Grotesque',sans-serif;margin:0}
+
+/* ===== exhibition skin ===== */
+body{font-family:Inter,system-ui,sans-serif}
+.dsp{font-family:'Plus Jakarta Sans',Arial,sans-serif!important;font-weight:800!important;letter-spacing:-.02em;line-height:1.04;font-variation-settings:normal}
+.k-q .dsp{font-style:italic}
+.xl{letter-spacing:-.02em}
+.sub,.body,.wk,.kr,.castl,.url,.cbox,.bb .who,.rl,.ticks{font-family:Inter,sans-serif!important}
+.kr{font-weight:600}
+.morph{font-family:'Plus Jakarta Sans',sans-serif!important;font-weight:800!important;font-size:116px!important}
+.k-d .stg::before,.k-q .stg::before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(255,255,255,.28),transparent 28%,transparent 78%,rgba(60,40,20,.06));z-index:0}
+.print{background:#FBF8F2;padding:18px;object-fit:contain;box-shadow:0 2px 3px rgba(0,0,0,.08),0 34px 60px -24px rgba(40,28,16,.45)}
+.mlabel{background:#fff;padding:16px 18px;box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.mlabel b{display:block;font:600 21px/1.2 Inter;color:#1A1714}
+.mlabel span{display:block;font:400 18px/1.35 Inter;color:#6B645D;margin-top:6px}
+.beam{position:absolute;inset:0;background:radial-gradient(ellipse 55% 75% at 28% 18%,rgba(255,236,214,.17),transparent 70%)}
+.rnum{font:500 30px Inter;color:#C9BFB3;margin:0;letter-spacing:.02em}
+.rq{font-size:104px!important;color:#1A1714;line-height:.94!important;margin:0}
+.rtitle{font-size:140px!important;color:#fff;line-height:.92!important}
+.rwall{font:400 34px/1.45 Inter;color:#B9AFA4;margin:0}
+.spot{z-index:2;pointer-events:none;box-shadow:0 0 0 4000px rgba(236,233,228,.62);border:5px solid #C00000}
+#share p,#share svg{z-index:3}
+#share .dsp,#share .note{z-index:4}
+.chcard{box-shadow:0 0 0 14px #fff,0 34px 50px -14px rgba(0,0,0,.4)}
+.rcard2{box-shadow:0 30px 50px -26px rgba(40,28,16,.5)}
+.cast{box-shadow:0 0 0 10px #fff}
+
+.k-c .stg::after{display:none}
+.k-c .grain{display:none}
+.k-c .cv img{filter:grayscale(1) contrast(1.05)}
+.bb.t-rs::after{left:auto;right:-27px;bottom:auto;top:calc(50% - 22px);transform:rotate(-45deg)}
+.bb.t-ls::after{right:auto;left:-27px;bottom:auto;top:calc(50% - 22px);transform:rotate(135deg)}
+.rch{font-family:'Gochi Hand',cursive;font-weight:400;font-style:normal;letter-spacing:0;color:#C00000;font-size:1.12em;line-height:.8}
+.rrule{left:120px;top:300px;width:120px;height:6px;background:#C00000}
+.k-r .rnum{color:#8A8178}
+.k-r .rtitle{color:#1A1714!important}
+.k-r .rwall{color:#5E5750}
+#open[data-b="-1"] .stg{background:#C00000}
+#open[data-b="0"] .stg{background:#C00000}
+
+#street[data-b="-1"] .stg{background:#C00000}
+#street[data-b="0"] .stg{background:#C00000}
+#street[data-b="1"] .stg{background:#FFFFFF}
+#street[data-b="2"] .stg{background:#FFFFFF}
+#street[data-b="3"] .stg{background:#FFFFFF}
+#street[data-b="4"] .stg{background:#FFFFFF}
+#street[data-b="5"] .stg{background:#FFFFFF}
+#street[data-b="-1"] #st-ph{left:370px;top:150px;width:1180px;height:786px;border-radius:40px;filter:none;box-shadow:0 60px 120px -40px rgba(60,0,0,.7)}
+#street[data-b="0"] #st-ph{left:370px;top:150px;width:1180px;height:786px;border-radius:40px;filter:none;box-shadow:0 60px 120px -40px rgba(60,0,0,.7)}
+#street[data-b="1"] #st-ph{left:370px;top:150px;width:1180px;height:786px;border-radius:40px;filter:none;box-shadow:0 40px 80px -30px rgba(40,28,16,.45)}
+#street[data-b="2"] #st-ph{left:370px;top:150px;width:1180px;height:786px;border-radius:40px;filter:none;box-shadow:0 40px 80px -30px rgba(40,28,16,.45)}
+#street[data-b="3"] #st-ph{left:370px;top:150px;width:1180px;height:786px;border-radius:40px;filter:none;box-shadow:0 40px 80px -30px rgba(40,28,16,.45)}
+#street[data-b="4"] #st-ph{left:370px;top:150px;width:1180px;height:786px;border-radius:40px;filter:none;box-shadow:0 40px 80px -30px rgba(40,28,16,.45)}
+#street[data-b="5"] #st-ph{left:370px;top:150px;width:1180px;height:786px;border-radius:40px;filter:none;box-shadow:0 40px 80px -30px rgba(40,28,16,.45)}
+#street #st-ph{overflow:hidden;transition:left 1.1s cubic-bezier(.65,0,.25,1),top 1.1s cubic-bezier(.65,0,.25,1),width 1.1s cubic-bezier(.65,0,.25,1),height 1.1s cubic-bezier(.65,0,.25,1),border-radius 1.1s,filter 1s,transform 1s,box-shadow 1s}
+#check[data-b="-1"] .stg{background:#C00000}
+#check[data-b="0"] .stg{background:#C00000}
+
+#chars[data-b="-1"] .stg{background:#ECE9E4}
+#chars[data-b="0"] .stg{background:#ECE9E4}
+#chars[data-b="1"] .stg{background:#ECE9E4}
+#chars[data-b="-1"] #ch0{left:120px;top:110px;width:400px;height:620px;border-radius:6px;opacity:1;transform:none}
+#chars[data-b="0"] #ch0{left:120px;top:110px;width:400px;height:620px;border-radius:6px;opacity:1;transform:none}
+#chars[data-b="1"] #ch0{left:160px;top:640px;width:380px;height:380px;border-radius:6px;opacity:1;transform:none}
+#chars[data-b="-1"] #ch1{left:555px;top:110px;width:400px;height:620px;border-radius:6px;opacity:1;transform:none}
+#chars[data-b="0"] #ch1{left:555px;top:110px;width:400px;height:620px;border-radius:6px;opacity:1;transform:none}
+#chars[data-b="1"] #ch1{left:580px;top:640px;width:380px;height:380px;border-radius:6px;opacity:1;transform:none}
+#chars[data-b="-1"] #ch2{left:990px;top:110px;width:400px;height:620px;border-radius:6px;opacity:1;transform:none}
+#chars[data-b="0"] #ch2{left:990px;top:110px;width:400px;height:620px;border-radius:6px;opacity:1;transform:none}
+#chars[data-b="1"] #ch2{left:1000px;top:640px;width:380px;height:380px;border-radius:6px;opacity:1;transform:none}
+#chars[data-b="-1"] #ch3{left:1425px;top:110px;width:400px;height:620px;border-radius:6px;opacity:1;transform:none}
+#chars[data-b="0"] #ch3{left:1425px;top:110px;width:400px;height:620px;border-radius:6px;opacity:1;transform:none}
+#chars[data-b="1"] #ch3{left:1420px;top:640px;width:380px;height:380px;border-radius:6px;opacity:1;transform:none}
+
+#persp[data-b="-1"] .stg{background:#C00000}
+#persp[data-b="0"] .stg{background:#C00000}
+
+#r2[data-b="-1"] .stg{background:#C00000}
+#r2[data-b="0"] .stg{background:#C00000}
+#r2 .rq{color:#fff}#r2 .rnum{color:#FFD9D2}#r2 .rrule{background:#fff}
+
+#into[data-b="-1"] .stg{background:#ECE9E4}
+#into[data-b="0"] .stg{background:#ECE9E4}
+#into[data-b="1"] .stg{background:#ECE9E4}
+#into[data-b="2"] .stg{background:#ECE9E4}
+#into[data-b="3"] .stg{background:#ECE9E4}
+#into[data-b="4"] .stg{background:#ECE9E4}
+#into[data-b="5"] .stg{background:#ECE9E4}
+#into[data-b="6"] .stg{background:#ECE9E4}
+#into[data-b="7"] .stg{background:#ECE9E4}
+
+#into .o.scrap{transform:none!important;transition:scale .45s cubic-bezier(.3,1.7,.5,1)!important}
+#cost[data-b="-1"] .stg{background:#ECE9E4}
+#cost[data-b="0"] .stg{background:#ECE9E4}
+#cost[data-b="1"] .stg{background:#ECE9E4}
+#cost[data-b="2"] .stg{background:#ECE9E4}
+#cost[data-b="2"] #k2,#cost[data-b="3"] #k2,#cost[data-b="2"] #k3,#cost[data-b="3"] #k3{translate:150px 0}#cost[data-b="2"] .note,#cost[data-b="3"] .note{}#cost[data-b="3"] p.note{opacity:0}
+#whatif[data-b="-1"] .stg{background:#C00000}
+#whatif[data-b="0"] .stg{background:#C00000}
+#whatif[data-b="1"] .stg{background:#C00000}
+
+#r3[data-b="-1"] .stg{background:#E3DED6}
+#r3[data-b="0"] .stg{background:#E3DED6}
+
+#remotes[data-b="-1"] .stg{background:#ECE9E4}
+#remotes[data-b="0"] .stg{background:#ECE9E4}
+#remotes[data-b="1"] .stg{background:#ECE9E4}
+#remotes[data-b="2"] .stg{background:#ECE9E4}
+#remotes[data-b="3"] .stg{background:#ECE9E4}
+#remotes[data-b="4"] .stg{background:#ECE9E4}
+#remotes[data-b="1"] .rc:not(#rc1){opacity:.25}#remotes[data-b="1"] #rc1{transform:translateY(-14px)}#remotes[data-b="1"] #rc1 .rcard2{border-color:#C00000}#remotes[data-b="2"] .rc:not(#rc2){opacity:.25}#remotes[data-b="2"] #rc2{transform:translateY(-14px)}#remotes[data-b="2"] #rc2 .rcard2{border-color:#C00000}#remotes[data-b="3"] .rc:not(#rc3){opacity:.25}#remotes[data-b="3"] #rc3{transform:translateY(-14px)}#remotes[data-b="3"] #rc3 .rcard2{border-color:#C00000}
+#bridge[data-b="-1"] .stg{background:#C00000}
+#bridge[data-b="0"] .stg{background:#C00000}
+#bridge[data-b="1"] .stg{background:#C00000}
+#aj[data-b="-1"] .stg{background:#C00000}
+#aj[data-b="0"] .stg{background:#C00000}
+#aj[data-b="1"] .stg{background:#E4E1DC}
+#aj[data-b="2"] .stg{background:#E4E1DC}
+#aj[data-b="3"] .stg{background:#ECE9E4}
+#aj[data-b="-1"] #aj-red{left:0px;top:0px;width:1920px;height:1080px;border-radius:0px;opacity:1;}
+#aj[data-b="0"] #aj-red{left:0px;top:0px;width:1920px;height:1080px;border-radius:0px;opacity:1;}
+#aj[data-b="1"] #aj-red{left:0px;top:0px;width:1920px;height:1080px;border-radius:0px;opacity:0;}
+#aj[data-b="2"] #aj-red{left:0px;top:0px;width:1920px;height:1080px;border-radius:0px;opacity:0;}
+#aj[data-b="3"] #aj-red{left:0px;top:0px;width:1920px;height:1080px;border-radius:0px;opacity:0;}
+#aj[data-b="-1"] #aj-flow{left:1130px;top:120px;width:700px;height:775px;border-radius:24px;opacity:1;rotate:3deg}
+#aj[data-b="0"] #aj-flow{left:1130px;top:120px;width:700px;height:775px;border-radius:24px;opacity:1;rotate:3deg}
+#aj[data-b="1"] #aj-flow{left:1130px;top:120px;width:700px;height:775px;border-radius:24px;opacity:0;rotate:3deg}
+#aj[data-b="2"] #aj-flow{left:1130px;top:120px;width:700px;height:775px;border-radius:24px;opacity:0;rotate:3deg}
+#aj[data-b="3"] #aj-flow{left:1130px;top:120px;width:700px;height:775px;border-radius:24px;opacity:0;rotate:3deg}
+#aj[data-b="-1"] #aj-3{left:380px;top:215px;width:1160px;height:787px;border-radius:0px;opacity:0;}
+#aj[data-b="0"] #aj-3{left:380px;top:215px;width:1160px;height:787px;border-radius:0px;opacity:0;}
+#aj[data-b="1"] #aj-3{left:380px;top:215px;width:1160px;height:787px;border-radius:0px;opacity:0;}
+#aj[data-b="2"] #aj-3{left:890px;top:500px;width:150px;height:102px;border-radius:4px;opacity:0;}
+#aj[data-b="3"] #aj-3{left:890px;top:500px;width:150px;height:102px;border-radius:4px;opacity:0;}
+#aj[data-b="-1"] #aj-b{left:-2900px;top:-900px;width:7488px;height:2336px;border-radius:0px;opacity:0;}
+#aj[data-b="0"] #aj-b{left:-2900px;top:-900px;width:7488px;height:2336px;border-radius:0px;opacity:0;}
+#aj[data-b="1"] #aj-b{left:-2900px;top:-900px;width:7488px;height:2336px;border-radius:0px;opacity:0;}
+#aj[data-b="2"] #aj-b{left:120px;top:260px;width:1680px;height:524px;border-radius:10px;opacity:1;}
+#aj[data-b="3"] #aj-b{left:120px;top:260px;width:1680px;height:524px;border-radius:10px;opacity:0;}
+
+#cm[data-b="-1"] .stg{background:#ECE9E4}
+#cm[data-b="0"] .stg{background:#ECE9E4}
+#cm[data-b="1"] .stg{background:#ECE9E4}
+
+#tree[data-b="-1"] .stg{background:#ECE9E4}
+#tree[data-b="0"] .stg{background:#ECE9E4}
+#tree[data-b="1"] .stg{background:#ECE9E4}
+#tree[data-b="2"] .stg{background:#ECE9E4}
+#tree[data-b="-1"] #g-pill{left:300px;top:90px;width:1320px;height:124px;border-radius:62px;opacity:1;}
+#tree[data-b="0"] #g-pill{left:300px;top:90px;width:1320px;height:124px;border-radius:62px;opacity:1;}
+#tree[data-b="1"] #g-pill{left:300px;top:90px;width:1320px;height:124px;border-radius:62px;opacity:1;}
+#tree[data-b="2"] #g-pill{left:300px;top:90px;width:1320px;height:124px;border-radius:62px;opacity:1;}
+#tree[data-b="2"] #g-left{opacity:.35}
+#split[data-b="-1"] .stg{background:#ECE9E4}
+#split[data-b="0"] .stg{background:#ECE9E4}
+
+#learn1[data-b="-1"] .stg{background:#C00000}
+#learn1[data-b="0"] .stg{background:#C00000}
+
+#r4[data-b="-1"] .stg{background:#E3DED6}
+#r4[data-b="0"] .stg{background:#E3DED6}
+
+#fig[data-b="-1"] .stg{background:#1E6A46}
+#fig[data-b="0"] .stg{background:#1E6A46}
+#fig[data-b="1"] .stg{background:#1E6A46}
+#fig[data-b="2"] .stg{background:#1E6A46}
+#fig[data-b="3"] .stg{background:#1E6A46}
+#fig[data-b="4"] .stg{background:#1E6A46}
+#fig[data-b="-1"] #fA{left:1040px;top:540px}
+#fig[data-b="0"] #fA{left:1040px;top:540px}
+#fig[data-b="1"] #fA{left:1180px;top:470px}
+#fig[data-b="2"] #fA{left:300px;top:900px}
+#fig[data-b="3"] #fA{left:900px;top:520px;opacity:0}
+#fig[data-b="4"] #fA{left:900px;top:520px;opacity:0}
+#fig[data-b="-1"] #fB{left:1560px;top:820px}
+#fig[data-b="0"] #fB{left:1560px;top:820px}
+#fig[data-b="1"] #fB{left:1480px;top:560px}
+#fig[data-b="2"] #fB{left:1760px;top:930px}
+#fig[data-b="3"] #fB{left:960px;top:540px;opacity:0}
+#fig[data-b="4"] #fB{left:960px;top:540px;opacity:0}
+#fB .nm-b{display:none}#fig[data-b="1"] #fB .nm-a{display:none}#fig[data-b="1"] #fB .nm-b{display:block}#fig[data-b="1"] #fB path{fill:#2E7D32}#fA .nm-b{display:none}#fig[data-b="1"] #fA .nm-a{display:none}#fig[data-b="1"] #fA .nm-b{display:block}#fig[data-b="1"] #fA path{fill:#7B3FC4}
+#fig .cv{background-image:radial-gradient(rgba(255,255,255,.18) 1.6px,transparent 1.7px);background-size:34px 34px}
+#fjq[data-b="-1"] .stg{background:#C00000}
+#fjq[data-b="0"] .stg{background:#C00000}
+#fjq[data-b="1"] .stg{background:#C00000}
+
+#share[data-b="-1"] .stg{background:#ECE9E4}
+#share[data-b="0"] .stg{background:#ECE9E4}
+#share[data-b="1"] .stg{background:#ECE9E4}
+#share[data-b="2"] .stg{background:#ECE9E4}
+#share[data-b="3"] .stg{background:#ECE9E4}
+#share[data-b="4"] .stg{background:#ECE9E4}
+#share[data-b="5"] .stg{background:#ECE9E4}
+#share[data-b="6"] .stg{background:#ECE9E4}
+#share[data-b="-1"] #s-ph{left:1000px;top:130px;width:794px;height:760px;border-radius:0px;opacity:1;}
+#share[data-b="0"] #s-ph{left:1000px;top:130px;width:794px;height:760px;border-radius:0px;opacity:1;}
+#share[data-b="1"] #s-ph{left:1000px;top:130px;width:794px;height:760px;border-radius:0px;opacity:1;}
+#share[data-b="2"] #s-ph{left:1000px;top:130px;width:794px;height:760px;border-radius:0px;opacity:1;}
+#share[data-b="3"] #s-ph{left:1000px;top:130px;width:794px;height:760px;border-radius:0px;opacity:1;}
+#share[data-b="4"] #s-ph{left:1000px;top:130px;width:794px;height:760px;border-radius:0px;opacity:1;}
+#share[data-b="5"] #s-ph{left:1000px;top:130px;width:794px;height:760px;border-radius:0px;opacity:1;}
+#share[data-b="6"] #s-ph{left:1000px;top:130px;width:794px;height:760px;border-radius:0px;opacity:1;}
+#share[data-b="-1"] #s-spot{left:1400px;top:510px;width:0px;height:0px;border-radius:999px;opacity:0;}
+#share[data-b="0"] #s-spot{left:1400px;top:510px;width:0px;height:0px;border-radius:999px;opacity:0;}
+#share[data-b="1"] #s-spot{left:1400px;top:510px;width:0px;height:0px;border-radius:999px;opacity:0;}
+#share[data-b="2"] #s-spot{left:1000px;top:758px;width:379px;height:130px;border-radius:60px;opacity:1;clip-path:inset(-628px -415px -2px -4px)}
+#share[data-b="3"] #s-spot{left:1438px;top:414px;width:367px;height:474px;border-radius:40px;opacity:1;clip-path:inset(-284px 0px -2px -438px)}
+#share[data-b="4"] #s-spot{left:1400px;top:510px;width:0px;height:0px;border-radius:999px;opacity:0;}
+#share[data-b="5"] #s-spot{left:1000px;top:758px;width:379px;height:130px;border-radius:60px;opacity:1;clip-path:inset(-628px -415px -2px -4px)}
+#share[data-b="6"] #s-spot{left:1438px;top:746px;width:367px;height:130px;border-radius:50px;opacity:1;clip-path:inset(-616px 0px -14px -438px)}
+
+#shq[data-b="-1"] .stg{background:#C00000}
+#shq[data-b="0"] .stg{background:#C00000}
+
+#ms1[data-b="-1"] .stg{background:#ECE9E4}
+#ms1[data-b="0"] .stg{background:#ECE9E4}
+
+#cms[data-b="-1"] .stg{background:#ECE9E4}
+#cms[data-b="0"] .stg{background:#ECE9E4}
+#cms[data-b="1"] .stg{background:#ECE9E4}
+#cms[data-b="2"] .stg{background:#ECE9E4}
+#cms[data-b="3"] .stg{background:#ECE9E4}
+
+#ms2[data-b="-1"] .stg{background:#ECE9E4}
+#ms2[data-b="0"] .stg{background:#ECE9E4}
+
+#msq[data-b="-1"] .stg{background:#C00000}
+#msq[data-b="0"] .stg{background:#C00000}
+
+#r5[data-b="-1"] .stg{background:#E3DED6}
+#r5[data-b="0"] .stg{background:#E3DED6}
+
+#coke[data-b="-1"] .stg{background:#ECE9E4}
+#coke[data-b="0"] .stg{background:#ECE9E4}
+#coke[data-b="1"] .stg{background:#ECE9E4}
+#coke[data-b="2"] .stg{background:#C00000}
+#coke[data-b="3"] .stg{background:#ECE9E4}
+#coke[data-b="4"] .stg{background:#ECE9E4}
+#coke[data-b="5"] .stg{background:#ECE9E4}
+#coke[data-b="6"] .stg{background:#ECE9E4}
+
+#ce[data-b="-1"] .stg{background:#ECE9E4}
+#ce[data-b="0"] .stg{background:#ECE9E4}
+#ce[data-b="1"] .stg{background:#ECE9E4}
+#ce[data-b="2"] .stg{background:#ECE9E4}
+#ce[data-b="3"] .stg{background:#ECE9E4}
+#ce[data-b="-1"] #ce-1{left:1000px;top:130px;width:392px;height:782px;border-radius:10px;opacity:1;}
+#ce[data-b="0"] #ce-1{left:1000px;top:130px;width:392px;height:782px;border-radius:10px;opacity:1;}
+#ce[data-b="1"] #ce-1{left:148px;top:300px;width:280px;height:562px;border-radius:6px;opacity:0;}
+#ce[data-b="2"] #ce-1{left:148px;top:300px;width:280px;height:562px;border-radius:6px;opacity:0;}
+#ce[data-b="3"] #ce-1{left:148px;top:300px;width:280px;height:562px;border-radius:6px;opacity:0;}
+
+#desire[data-b="-1"] .stg{background:#000}
+#desire[data-b="0"] .stg{background:#000}
+#desire[data-b="1"] .stg{background:#000}
+#desire[data-b="2"] .stg{background:#000}
+#desire[data-b="1"] .plan,#desire[data-b="2"] .plan{stroke-dashoffset:0}#desire[data-b="2"] .walk{stroke-dashoffset:0}#desire[data-b="2"] .plan{opacity:.5}
+#csw[data-b="-1"] .stg{background:#ECE9E4}
+#csw[data-b="0"] .stg{background:#ECE9E4}
+#csw[data-b="1"] .stg{background:#ECE9E4}
+#csw[data-b="2"] .stg{background:#ECE9E4}
+
+#bias[data-b="-1"] .stg{background:#C00000}
+#bias[data-b="0"] .stg{background:#C00000}
+#bias[data-b="1"] .stg{background:#C00000}
+
+#r6[data-b="-1"] .stg{background:#E3DED6}
+#r6[data-b="0"] .stg{background:#E3DED6}
+
+#ready[data-b="-1"] .stg{background:#ECE9E4}
+#ready[data-b="0"] .stg{background:#ECE9E4}
+#ready[data-b="1"] .stg{background:#ECE9E4}
+
+#cmt[data-b="-1"] .stg{background:#ECE9E4}
+#cmt[data-b="0"] .stg{background:#ECE9E4}
+#cmt[data-b="1"] .stg{background:#ECE9E4}
+
+#cons[data-b="-1"] .stg{background:#ECE9E4}
+#cons[data-b="0"] .stg{background:#ECE9E4}
+#cons[data-b="1"] .stg{background:#ECE9E4}
+#cons[data-b="2"] .stg{background:#ECE9E4}
+#cons[data-b="3"] .stg{background:#ECE9E4}
+
+#tq[data-b="-1"] .stg{background:#C00000}
+#tq[data-b="0"] .stg{background:#C00000}
+
+#clr[data-b="-1"] .stg{background:#ECE9E4}
+#clr[data-b="0"] .stg{background:#ECE9E4}
+#clr[data-b="1"] .stg{background:#ECE9E4}
+#clr[data-b="2"] .stg{background:#ECE9E4}
+#clr[data-b="3"] .stg{background:#ECE9E4}
+
+#own[data-b="-1"] .stg{background:#ECE9E4}
+#own[data-b="0"] .stg{background:#ECE9E4}
+#own[data-b="1"] .stg{background:#ECE9E4}
+#own[data-b="2"] .stg{background:#C00000}
+#own[data-b="1"] .morph .a{opacity:0;transform:translateY(-50%)}#own[data-b="1"] .morph .t{opacity:1;transform:none}
+#r7[data-b="-1"] .stg{background:#E3DED6}
+#r7[data-b="0"] .stg{background:#E3DED6}
+
+#cheat[data-b="-1"] .stg{background:#ECE9E4}
+#cheat[data-b="0"] .stg{background:#ECE9E4}
+
+#nat[data-b="-1"] .stg{background:#C00000}
+#nat[data-b="0"] .stg{background:#C00000}
+#nat[data-b="1"] .stg{background:#C00000}
+#nat[data-b="2"] .stg{background:#C00000}
+#nat[data-b="3"] .stg{background:#C00000}
+#nat[data-b="4"] .stg{background:#C00000}
+
+#fin[data-b="-1"] .stg{background:#ECE9E4}
+#fin[data-b="0"] .stg{background:#ECE9E4}
+#fin[data-b="1"] .stg{background:#ECE9E4}
+
+#prog{position:fixed;left:0;top:0;height:4px;background:#C00000;width:0;z-index:30;transition:width .4s}
+#hint{position:fixed;left:50%;bottom:26px;translate:-50% 0;z-index:30;font:600 13px Inter;letter-spacing:.14em;text-transform:uppercase;color:#fff;opacity:.85;transition:opacity .5s;pointer-events:none;animation:bob 2s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(6px)}}
+#hint.off{opacity:0}
+#tips{position:fixed;right:16px;bottom:14px;z-index:30;font:500 12px Inter;color:#8a817a;background:#ffffffd9;border-radius:999px;padding:6px 12px;transition:opacity .8s}
+#tips.off{opacity:0;pointer-events:none}
+@media(max-width:760px),(hover:none){#tips{display:none}}
+#notes{position:fixed;left:50%;bottom:20px;translate:-50% 0;z-index:40;width:min(760px,94vw);background:#171412f2;color:#fff;border-radius:16px;padding:16px 20px;font:16px/1.5 Inter;display:none}
+#notes.show{display:block}
+#notes b{display:flex;justify-content:space-between;color:#FFC9BE;font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:6px}
+@media(prefers-reduced-motion:reduce){*{transition-duration:.01ms!important;animation:none!important}html{scroll-behavior:auto}}
+</style><style>
+/* lighter speech bubbles */
+.bb{border:3px solid #141110!important;border-radius:26px!important;padding:16px 26px 20px!important;box-shadow:7px 7px 0 var(--sh,#C00000)!important;font-family:'Plus Jakarta Sans',Arial,sans-serif!important;font-weight:600;line-height:1.18!important;font-size:calc(var(--fs,1)*1em)}
+.bb::after{width:26px!important;height:26px!important;border-width:0 3px 3px 0!important;bottom:-16px!important}
+.bb.t-rs::after{right:-16px!important;top:calc(50% - 13px)!important;bottom:auto!important}
+.bb.t-ls::after{left:-16px!important;top:calc(50% - 13px)!important;bottom:auto!important}
+.bb .who{font:600 17px Inter,sans-serif!important;letter-spacing:.02em!important;margin-bottom:4px!important}
+/* stickers: cut-outs with a white die-cut edge */
+.stk,.stk2{filter:drop-shadow(5px 0 0 #fff) drop-shadow(-5px 0 0 #fff) drop-shadow(0 5px 0 #fff) drop-shadow(0 -5px 0 #fff) drop-shadow(0 16px 18px rgba(40,28,16,.28))}
+.scr{border-radius:22px}
+.rcard2 img.stk2{mix-blend-mode:normal}
+/* hovers */
+.o.stk,.o.print,.o.scrap,.o.cast,.o.mlabel{transition:opacity .6s ease,transform .8s cubic-bezier(.2,.8,.2,1),scale .45s cubic-bezier(.3,1.7,.5,1),translate .45s cubic-bezier(.3,1.7,.5,1),box-shadow .4s}
+.o.on.stk,.o.on.print,.o.on.scrap,.o.on.cast,.o.on.mlabel{transition-delay:var(--d,0s),var(--d,0s),0s,0s,0s}
+.o.on.stk:hover{scale:1.07;translate:0 -14px;cursor:grab}
+.o.on.stk:active{cursor:grabbing;scale:1.03}
+.o.on.print:hover{translate:0 -10px;box-shadow:0 2px 3px rgba(0,0,0,.08),0 50px 70px -26px rgba(40,28,16,.55)}
+.o.on.scrap:hover{scale:1.12}
+.cast img{transition:transform .45s cubic-bezier(.3,1.7,.5,1)}
+.cast img{transform-origin:50% 100%}
+.o.on.cast:hover img{transform:scale(1.03)}
+.bb.on:hover{animation:wob .6s ease}
+@keyframes wob{0%,100%{rotate:0deg}25%{rotate:-2.5deg}55%{rotate:1.8deg}80%{rotate:-.6deg}}
+.rcard2 img{transition:transform .45s cubic-bezier(.3,1.7,.5,1)}
+.rcard2:hover img{transform:rotate(-8deg) scale(1.08)}
+.chcard img{transition:transform .45s cubic-bezier(.3,1.7,.5,1)}
+.chcard:hover img{transform:translateY(-16px) scale(1.04)}
+.sticky2{transition:opacity .6s,transform .8s,scale .35s cubic-bezier(.3,1.7,.5,1)}.sticky2.on:hover{scale:1.1;z-index:5}
+.mlabel.on:hover{translate:0 -4px}
+@media (prefers-reduced-motion:reduce){.o.on:hover,.cast:hover img,.rcard2:hover img{scale:1!important;translate:none!important;transform:none!important;animation:none!important}}
+</style>
+<style>.hw{font-family:'Gochi Hand',cursive;font-size:74px;line-height:1;color:#C00000;white-space:nowrap;z-index:5;text-shadow:3px 0 0 #fff,-3px 0 0 #fff,0 3px 0 #fff,0 -3px 0 #fff,2px 2px 0 #fff,-2px -2px 0 #fff,2px -2px 0 #fff,-2px 2px 0 #fff;cursor:default}
+.o.hw{transition:opacity .6s ease,transform .8s cubic-bezier(.2,.8,.2,1),scale .4s cubic-bezier(.3,1.7,.5,1)}
+.o.on.hw{transition-delay:var(--d,0s),var(--d,0s),0s}
+.o.on.hw:hover{scale:1.18}
+.hwP{font-family:'Gochi Hand',cursive;font-size:190px;line-height:1;color:#fff;z-index:5;white-space:nowrap;text-shadow:0 6px 30px rgba(0,0,0,.35)}
+#st-ph{will-change:transform}
+.loop4 img{position:absolute;left:0;bottom:0;width:100%;height:100%;object-fit:contain;object-position:50% 100%;opacity:0;animation:loop4 12s infinite}
+.loop4 img{rotate:0deg!important}
+.loop4 img:nth-child(2){animation-delay:3s}.loop4 img:nth-child(3){animation-delay:6s}.loop4 img:nth-child(4){animation-delay:9s}
+@keyframes loop4{0%,24.99%{opacity:1}25%,100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.loop4 img:first-child{opacity:1}}
+</style>
+</head><body>
+<div id="prog"></div>
+<div id="hint">Scroll</div>
+<div id="tips">Scroll or ← → to move · F full screen · N notes</div>
+<section class="sc k-q" id="open" data-n="0" data-label="Opening" data-notes="[&quot;[0:00\u20130:30] [0:00] Welcome. Two minutes of setup, then straight into the photo.&quot;]"><div class="stg"><div class="cv">
+<svg class="ab o  spin" data-on="0+" data-star="26,0.6" viewBox="-100 -100 200 200" style="left:900px;top:-300px;width:1500px;height:1500px"><polygon fill="#B00000"/></svg>
+<p class="ab o up dsp xl" data-on="0+" style="left:0;top:90px;width:1920px;text-align:center;font-size:144px;color:#FFFFFF;--d:0s;line-height:.86">Great<br>Collaborations</p>
+<p class="ab o up sub" data-on="0+" style="left:0;top:500px;width:1920px;text-align:center;font-size:40px;color:#FFD9D2;--d:0.3s;">On collaboration with designers</p>
+<div class="ab o up cast" data-on="0+" style="left:120px;top:690px;width:398px;height:290px;background:#16130F;--d:0.40s"><img src="img/jai.webp" alt="Jai &amp; Veeru" style="left:-26px;top:-112px;width:464px;height:657px"></div><p class="ab o castl" data-on="0+" style="left:120px;top:994px;width:398px;text-align:center;color:#FFD9D2;--d:0.80s">Jai &amp; Veeru</p><div class="ab o up cast" data-on="0+" style="left:548px;top:690px;width:398px;height:290px;background:#16130F;--d:0.52s"><img src="img/sherlock.webp" alt="Sherlock &amp; Watson" style="left:11px;top:-140px;width:368px;height:430px"></div><p class="ab o castl" data-on="0+" style="left:548px;top:994px;width:398px;text-align:center;color:#FFD9D2;--d:0.92s">Sherlock &amp; Watson</p><div class="ab o up cast" data-on="0+" style="left:975px;top:690px;width:398px;height:290px;background:#16130F;--d:0.64s"><img src="img/phineas.webp" alt="Phineas &amp; Ferb" style="left:7px;top:-114px;width:366px;height:498px"></div><p class="ab o castl" data-on="0+" style="left:975px;top:994px;width:398px;text-align:center;color:#FFD9D2;--d:1.04s">Phineas &amp; Ferb</p><div class="ab o up cast" data-on="0+" style="left:1402px;top:690px;width:398px;height:290px;background:#16130F;--d:0.76s"><img src="img/munna_c.webp" alt="Munna &amp; Circuit" style="left:-25px;top:-128px;width:437px;height:566px"></div><p class="ab o castl" data-on="0+" style="left:1402px;top:994px;width:398px;text-align:center;color:#FFD9D2;--d:1.16s">Munna &amp; Circuit</p></div></div></section>
+<section class="sc k-d" id="street" data-n="5" data-label="The street" data-notes="[&quot;[0:30\u20130:45] Show the photo for ~5 seconds. Don\u2019t say anything. Then click.&quot;, &quot;[0:45\u20131:45] Ask them to write or shout three things. Don\u2019t think too much.&quot;, &quot;[1:45\u20132:30] Click in a few of the things people called out. Everyone saw the same photo \u2014 and noticed different things.&quot;, &quot;[1:45\u20132:30] Click in a few of the things people called out. Everyone saw the same photo \u2014 and noticed different things.&quot;, &quot;[1:45\u20132:30] Click in a few of the things people called out. Everyone saw the same photo \u2014 and noticed different things.&quot;, &quot;[1:45\u20132:30] Click in a few of the things people called out. Everyone saw the same photo \u2014 and noticed different things.&quot;]"><div class="stg"><div class="cv">
+<div class="mo" id="st-ph"><img src="img/market.webp" alt="A crowded market street: stalls, old houses, a rickshaw" style="position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;border-radius:inherit"><div class="ab o" data-on="1" style="left:0;top:0;width:100%;height:100%;background:#C00000;transition:opacity .7s ease"></div></div>
+<p class="ab o up dsp" data-on="1" style="left:470px;top:360px;width:980px;font-size:77px;color:#FFFFFF;--d:.35s;line-height:.95;text-align:center;z-index:3">What are three things you noticed?</p>
+<p class="ab o up note" data-on="1" style="left:370px;top:620px;width:1180px;font-size:52px;color:#FFD9D2;--d:.7s;text-align:center;z-index:3">Don’t think too much.</p>
+<p class="ab o pop hw" data-on="2+" style="left:1528px;top:600px;rotate:-4deg;--d:.35s">Stalls</p><svg class="ab o mark" data-on="2+" style="left:0;top:0;z-index:4;--d:.7s" width="1920" height="1080"><path d="M1540 672 C1480 700 1420 716 1370 712 M1394 694 L1368 713 L1396 728" fill="none" stroke="#C00000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></svg><p class="ab o pop hw" data-on="3+" style="left:1528px;top:250px;rotate:3deg;--d:.35s">Old houses</p><svg class="ab o mark" data-on="3+" style="left:0;top:0;z-index:4;--d:.7s" width="1920" height="1080"><path d="M1536 318 C1470 330 1400 340 1330 336 M1354 318 L1328 337 L1356 352" fill="none" stroke="#C00000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></svg><p class="ab o pop hw" data-on="3+" style="left:150px;top:250px;rotate:-5deg;--d:.35s">Colours</p><svg class="ab o mark" data-on="3+" style="left:0;top:0;z-index:4;--d:.7s" width="1920" height="1080"><path d="M300 330 C340 370 380 410 430 440 M404 440 L432 442 L424 416" fill="none" stroke="#C00000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></svg><p class="ab o pop hw" data-on="4+" style="left:130px;top:560px;rotate:-3deg;--d:.35s">Street</p><svg class="ab o mark" data-on="4+" style="left:0;top:0;z-index:4;--d:.7s" width="1920" height="1080"><path d="M300 640 C420 700 560 780 680 840 M652 842 L682 842 L670 816" fill="none" stroke="#C00000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></svg><p class="ab o pop hw" data-on="4+" style="left:780px;top:962px;rotate:2deg;--d:.35s">Rikshaw</p><svg class="ab o mark" data-on="4+" style="left:0;top:0;z-index:4;--d:.7s" width="1920" height="1080"><path d="M800 970 C790 940 800 910 826 880 M808 896 L828 878 L834 904" fill="none" stroke="#C00000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></svg><p class="ab o pop hw" data-on="5" style="left:150px;top:850px;rotate:-4deg;--d:.35s">Bazaar</p><p class="ab o pop hw" data-on="5" style="left:1290px;top:962px;rotate:-2deg;--d:.35s">Shopping</p><p class="ab o reveal hwP" data-on="5" style="left:720px;top:380px;--d:.4s">People</p></div></div></section>
+<section class="sc k-q" id="check" data-n="0" data-label="The relationship check" data-notes="[&quot;[2:30\u20133:00] Scan the QR \u2014 the relationship check (qna-sooty.vercel.app). 9 questions, about 3 minutes. Answer for the last real project, not the ideal one.&quot;]"><div class="stg"><div class="cv">
+<svg class="ab o  spin" data-on="0+" data-star="24,0.55" viewBox="-100 -100 200 200" style="left:940px;top:40px;width:1100px;height:1100px"><polygon fill="#A80000"/></svg>
+<p class="ab o up dsp" data-on="0+" style="left:120px;top:110px;width:980px;font-size:96px;color:#FFFFFF;--d:0s;line-height:.92">Think about the last project with your designer.</p>
+<div class="ab o up" data-on="0+" style="left:128px;top:640px;width:300px;height:300px;background:#fff;padding:14px;--d:.4s"><img src="img/qr.webp" alt="QR code for the relationship check" style="width:272px;height:272px"></div>
+<div class="ab o up" data-on="0+" style="left:480px;top:650px;width:560px;--d:0.6s"><p class="note" style="font-size:48px;color:#FFD9D2">Scan to begin</p><div style="display:flex;gap:56px;margin-top:22px"><div><p class="dsp" style="font-size:120px;color:#fff;line-height:.85">9</p><p class="body" style="font-size:30px;color:#FFE3DD;margin-top:10px">questions</p></div><div style="border-left:2px solid rgba(255,255,255,.35);padding-left:56px"><p class="dsp" style="font-size:120px;color:#fff;line-height:.85">3</p><p class="body" style="font-size:30px;color:#FFE3DD;margin-top:10px">minutes</p></div></div></div>
+<a class="ab" href="https://qna-sooty.vercel.app/" target="_blank" rel="noopener" style="left:128px;top:640px;width:900px;height:300px" aria-label="Open the relationship check"></a>
+<div class="ab o ride loop4" data-on="0+" style="left:1250px;top:250px;width:480px;height:680px;--d:0.2s;"><img class="stk" src="img/jai.webp" alt="Jai and Veeru on a motorbike" style="rotate:-4deg"><img class="stk" src="img/sherlock.webp" alt="Sherlock and Watson" style="rotate:3deg"><img class="stk" src="img/phineas.webp" alt="Phineas and Ferb" style="rotate:-2deg"><img class="stk" src="img/munna_c.webp" alt="Munna and Circuit" style="rotate:5deg"></div>
+</div></div></section>
+<section class="sc k-d" id="chars" data-n="1" data-label="The characters" data-notes="[&quot;[6:00\u20137:00] Results: show of hands for each character.&quot;, &quot;[8:30\u20139:15] Let a few people answer. Transition: remember the photograph?&quot;]"><div class="stg"><div class="cv"><div class="mo chcard" id="ch0"><div class="chbg"></div><img src="img/jai.webp" alt="Jai &amp; Veeru"></div><p class="ab o up dsp" data-on="0" style="left:120px;top:760px;width:400px;font-size:37px;color:#16130F;--d:0.0s;">The Navigator</p><p class="ab o up body" data-on="0" style="left:120px;top:818px;width:400px;font-size:26px;color:#6B635C;--d:0.0s;">Jai &amp; Veeru</p><p class="ab o up note" data-on="0" style="left:120px;top:862px;width:400px;font-size:38px;color:#1C2FB0;--d:0.25s;">Are we going in the right direction?</p><div class="mo chcard" id="ch1"><div class="chbg"></div><img src="img/sherlock.webp" alt="Sherlock &amp; Watson"></div><p class="ab o up dsp" data-on="0" style="left:555px;top:760px;width:400px;font-size:37px;color:#16130F;--d:0.15s;">The Investigator</p><p class="ab o up body" data-on="0" style="left:555px;top:818px;width:400px;font-size:26px;color:#6B635C;--d:0.15s;">Sherlock &amp; Watson</p><p class="ab o up note" data-on="0" style="left:555px;top:862px;width:400px;font-size:38px;color:#1C2FB0;--d:0.4s;">What are we missing?</p><div class="mo chcard" id="ch2"><div class="chbg"></div><img src="img/phineas.webp" alt="Phineas &amp; Ferb"></div><p class="ab o up dsp" data-on="0" style="left:990px;top:760px;width:400px;font-size:37px;color:#16130F;--d:0.3s;">The Inventor</p><p class="ab o up body" data-on="0" style="left:990px;top:818px;width:400px;font-size:26px;color:#6B635C;--d:0.3s;">Phineas &amp; Ferb</p><p class="ab o up note" data-on="0" style="left:990px;top:862px;width:400px;font-size:38px;color:#1C2FB0;--d:0.55s;">What else is possible?</p><div class="mo chcard" id="ch3"><div class="chbg"></div><img src="img/munna_c.webp" alt="Munna &amp; Circuit"></div><p class="ab o up dsp" data-on="0" style="left:1425px;top:760px;width:400px;font-size:37px;color:#16130F;--d:0.44999999999999996s;">The Improviser</p><p class="ab o up body" data-on="0" style="left:1425px;top:818px;width:400px;font-size:26px;color:#6B635C;--d:0.44999999999999996s;">Munna &amp; Circuit</p><p class="ab o up note" data-on="0" style="left:1425px;top:862px;width:400px;font-size:38px;color:#1C2FB0;--d:0.7s;">What can we still do?</p><p class="ab o up dsp" data-on="1" style="left:120px;top:100px;width:1500px;font-size:67px;color:#16130F;--d:0s;line-height:.95">Do you think your designer would get the same character?</p></div></div></section>
+<section class="sc k-r" id="r2" data-n="0" data-label="Room 1" data-notes="[&quot;What designers told us, in their words.&quot;]"><div class="stg"><div class="cv"><svg class="ab o spin" data-on="0" data-star="24,0.55" viewBox="-100 -100 200 200" style="left:870px;top:40px;width:1100px;height:1100px"><polygon fill="#A80000"/></svg><div class="ab o ride loop4" data-on="0" style="left:1180px;top:250px;width:480px;height:680px;--d:0.2s;"><img class="stk" src="img/jai.webp" alt="Jai and Veeru" style="rotate:-4deg"><img class="stk" src="img/sherlock.webp" alt="Sherlock and Watson" style="rotate:3deg"><img class="stk" src="img/phineas.webp" alt="Phineas and Ferb" style="rotate:-2deg"><img class="stk" src="img/munna_c.webp" alt="Munna and Circuit" style="rotate:5deg"></div><div class="ab rrule"></div>
+<p class="ab o up rnum" data-on="0" style="left:120px;top:330px">Room 01</p>
+<p class="ab o up dsp rq" data-on="0" style="left:112px;top:390px;width:900px;--d:.15s">Let’s find these characters in our work.</p>
+<p class="ab o up note" data-on="0" style="left:120px;top:880px;width:860px;font-size:52px;color:#FFD9D2;--d:.9s">Every duo has been here.</p></div></div></section>
+<section class="sc k-d" id="into" data-n="6" data-label="What we get into" data-notes="[&quot;[10:00\u201310:45] What designers told us, in their words. Click to drop in each phrase \u2014 don\u2019t read them all aloud. Say: \u201cNone of this is about designers versus PMs. It\u2019s what happens to us, together.\u201d&quot;, &quot;[10:00\u201310:45] What designers told us, in their words. Click to drop in each phrase \u2014 don\u2019t read them all aloud. Say: \u201cNone of this is about designers versus PMs. It\u2019s what happens to us, together.\u201d&quot;, &quot;[10:00\u201310:45] What designers told us, in their words. Click to drop in each phrase \u2014 don\u2019t read them all aloud. Say: \u201cNone of this is about designers versus PMs. It\u2019s what happens to us, together.\u201d&quot;, &quot;[10:00\u201310:45] What designers told us, in their words. Click to drop in each phrase \u2014 don\u2019t read them all aloud. Say: \u201cNone of this is about designers versus PMs. It\u2019s what happens to us, together.\u201d&quot;, &quot;[10:00\u201310:45] What designers told us, in their words. Click to drop in each phrase \u2014 don\u2019t read them all aloud. Say: \u201cNone of this is about designers versus PMs. It\u2019s what happens to us, together.\u201d&quot;, &quot;[10:00\u201310:45] What designers told us, in their words. Click to drop in each phrase \u2014 don\u2019t read them all aloud. Say: \u201cNone of this is about designers versus PMs. It\u2019s what happens to us, together.\u201d&quot;, &quot;[10:00\u201310:45] What designers told us, in their words. Click to drop in each phrase \u2014 don\u2019t read them all aloud. Say: \u201cNone of this is about designers versus PMs. It\u2019s what happens to us, together.\u201d&quot;, &quot;[10:00\u201310:45] What designers told us, in their words. Click to drop in each phrase \u2014 don\u2019t read them all aloud. Say: \u201cNone of this is about designers versus PMs. It\u2019s what happens to us, together.\u201d&quot;]"><div class="stg"><div class="cv"><p class="ab o up dsp" data-on="0+" style="left:120px;top:150px;width:620px;font-size:88px;color:#16130F;--d:0s;line-height:.92">Sometimes,<br>together,<br>we get into…</p><p class="ab o pop scrap" data-on="1+" style="left:780px;top:170px;rotate:-3deg">Back &amp; forth discussions…</p><p class="ab o pop scrap" data-on="2+" style="left:1330px;top:300px;rotate:2deg">Post-UT scope-outs..</p><p class="ab o pop scrap" data-on="3+" style="left:860px;top:420px;rotate:1deg">Solution-first approach</p><p class="ab o pop scrap" data-on="4+" style="left:1230px;top:560px;rotate:-2deg">Never-ending iterations..</p><p class="ab o pop scrap" data-on="5+" style="left:760px;top:680px;rotate:2deg">LoDs to validate our assumptions..</p><p class="ab o pop scrap" data-on="6+" style="left:980px;top:820px;rotate:-1deg">Different POVs during leadership reviews</p></div></div></section>
+<section class="sc k-d" id="cost" data-n="2" data-label="The cost" data-notes="[&quot;[10:45\u201311:30] Point at KR 01\u2019s rework, then the arrows pushing KR 02 and 03. \u201cNot every iteration is bad \u2014 some are where good ideas come from. But some of it is us resolving things we could have aligned on earlier.\u201d Click for Discovering.&quot;, &quot;[10:45\u201311:30] Point at KR 01\u2019s rework, then the arrows pushing KR 02 and 03. \u201cNot every iteration is bad \u2014 some are where good ideas come from. But some of it is us resolving things we could have aligned on earlier.\u201d Click for Discovering.&quot;, &quot;[10:45\u201311:30] Point at KR 01\u2019s rework, then the arrows pushing KR 02 and 03. \u201cNot every iteration is bad \u2014 some are where good ideas come from. But some of it is us resolving things we could have aligned on earlier.\u201d Click for Discovering.&quot;]"><div class="stg"><div class="cv"><p class="ab o up dsp" data-on="0+" style="left:120px;top:100px;width:1500px;font-size:67px;color:#16130F;--d:0s;">&amp; eventually, what does it cost?</p><p class="ab o wk" data-on="0+" style="left:420px;top:250px;width:150px">W1</p><div class="ab o" data-on="0+" style="left:420px;top:290px;width:1px;height:400px;background:#E4E0DB"></div><p class="ab o wk" data-on="0+" style="left:570px;top:250px;width:150px">W2</p><div class="ab o" data-on="0+" style="left:570px;top:290px;width:1px;height:400px;background:#E4E0DB"></div><p class="ab o wk" data-on="0+" style="left:720px;top:250px;width:150px">W3</p><div class="ab o" data-on="0+" style="left:720px;top:290px;width:1px;height:400px;background:#E4E0DB"></div><p class="ab o wk" data-on="0+" style="left:870px;top:250px;width:150px">W4</p><div class="ab o" data-on="0+" style="left:870px;top:290px;width:1px;height:400px;background:#E4E0DB"></div><p class="ab o wk" data-on="0+" style="left:1020px;top:250px;width:150px">W5</p><div class="ab o" data-on="0+" style="left:1020px;top:290px;width:1px;height:400px;background:#E4E0DB"></div><p class="ab o wk" data-on="0+" style="left:1170px;top:250px;width:150px">W6</p><div class="ab o" data-on="0+" style="left:1170px;top:290px;width:1px;height:400px;background:#E4E0DB"></div><p class="ab o wk" data-on="0+" style="left:1320px;top:250px;width:150px">W7</p><div class="ab o" data-on="0+" style="left:1320px;top:290px;width:1px;height:400px;background:#E4E0DB"></div><p class="ab o wk" data-on="0+" style="left:1470px;top:250px;width:150px">W8</p><div class="ab o" data-on="0+" style="left:1470px;top:290px;width:1px;height:400px;background:#E4E0DB"></div><p class="ab o wk" data-on="0+" style="left:1620px;top:250px;width:150px">W9</p><div class="ab o" data-on="0+" style="left:1620px;top:290px;width:1px;height:400px;background:#E4E0DB"></div><p class="ab o kr" data-on="0+" style="left:150px;top:312px">KR 01</p><p class="ab o kr" data-on="0+" style="left:150px;top:442px">KR 02</p><p class="ab o kr" data-on="0+" style="left:150px;top:572px">KR 03</p><div class="ab o bar" id="k1" data-on="0+" style="left:420px;top:308px;width:390px;height:64px"></div><div class="ab o pop rwk" data-on="1+" style="left:810px;top:308px;width:165px;height:64px">Rework</div><div class="ab o ghost" data-on="2+" style="left:720px;top:438px;width:150px;height:64px"></div><div class="ab o ghost" data-on="2+" style="left:1035px;top:568px;width:150px;height:64px"></div><div class="ab o bar" id="k2" data-on="0+" style="left:720px;top:438px;width:450px;height:64px"></div><div class="ab o bar" id="k3" data-on="0+" style="left:1035px;top:568px;width:450px;height:64px"></div><svg class="ab o mark" data-on="2+" style="left:0;top:0;--d:0.5s" width="1920" height="1080"><path d="M730 418 H854 M836 406 L856 418 L836 430" fill="none" stroke="#C00000" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></svg><svg class="ab o mark" data-on="2+" style="left:0;top:0;--d:0.5s" width="1920" height="1080"><path d="M1045 548 H1169 M1151 536 L1171 548 L1151 560" fill="none" stroke="#C00000" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></svg><p class="ab o up note" data-on="2+" style="left:1660px;top:566px;width:240px;font-size:48px;color:#C00000;--d:0.9s">Spill over</p></div></div></section>
+<section class="sc k-q" id="whatif" data-n="1" data-label="What if" data-notes="[&quot;[10:45\u201311:30] Point at KR 01\u2019s rework, then the arrows pushing KR 02 and 03. \u201cNot every iteration is bad \u2014 some are where good ideas come from. But some of it is us resolving things we could have aligned on earlier.\u201d Click for Discovering.&quot;, &quot;[11:30\u201311:45] Read it once, slowly. Click for the bridge line, then go to the four gaps.&quot;]"><div class="stg"><div class="cv">
+<p class="ab o up dsp" data-on="0+" style="left:120px;top:130px;width:1560px;font-size:77px;color:#FFFFFF;--d:0s;line-height:.98">What if we spent less time resolving misunderstandings, and more time discovering better possibilities?</p>
+<div class="ab o up" data-on="0+" style="left:120px;top:560px;width:700px;--d:.5s"><p class="note" style="font-size:52px;color:#FFD9D2;margin:0">Resolving</p><p class="body" style="font-size:34px;color:#FFE9E4;margin:8px 0 0">Misunderstandings, missing context &amp; unnecessary iterations.</p></div>
+<svg class="ab o mark" data-on="0+" style="left:0;top:0;--d:0.9s" width="1920" height="1080"><path d="M880 650 H1040 M1008 622 L1044 650 L1008 678" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></svg>
+<div class="ab o up" data-on="0+" style="left:1110px;top:560px;width:700px;--d:1.3s"><p class="note" style="font-size:52px;color:#fff;margin:0">Discovering</p><p class="body" style="font-size:34px;color:#fff;margin:8px 0 0">New opportunities, better approaches &amp; finding unknowns.</p></div>
+<p class="ab o up note" data-on="1" style="left:120px;top:900px;width:900px;font-size:48px;color:#FFD9D2;--d:0s;">Let’s see how we can achieve this.</p></div></div></section>
+<section class="sc k-r" id="r3" data-n="0" data-label="Room 2" data-notes="[&quot;Two exhibits. One everyday, one ours. Problem first.&quot;]"><div class="stg"><div class="cv"><div class="ab o zm" data-on="0" style="left:1060px;top:180px;width:760px;height:760px;border-radius:50%;background:#C00000"></div><img class="ab o rise stk" data-on="0" src="img/jai.webp" alt="Jai &amp; Veeru" style="left:1137px;top:250px;width:607px;height:860px;rotate:0deg;--d:0.3s"><div class="ab rrule"></div>
+<p class="ab o up rnum" data-on="0" style="left:120px;top:330px">Room 02</p>
+<p class="ab o up dsp rq" data-on="0" style="left:112px;top:390px;width:900px;--d:.15s">Let’s find the <span class="rch">Navigator</span> in our work.</p>
+<p class="ab o up note" data-on="0" style="left:120px;top:880px;width:860px;font-size:52px;color:#1C2FB0;--d:.9s">Jai &amp; Veeru — are we going in the right direction?</p></div></div></section>
+<section class="sc k-d" id="remotes" data-n="4" data-label="Remotes" data-notes="[&quot;PARTICIPATION. [11:45\u201312:30] Hands up for A, B or C. Ask one person from each camp why. Don\u2019t reveal yet.&quot;, &quot;REVEAL. [12:30\u201313:15] One click per remote. \u201cEach one is the best design \u2014 for a different problem.\u201d Focus on the problem, not the solution.&quot;, &quot;REVEAL. [12:30\u201313:15] One click per remote. \u201cEach one is the best design \u2014 for a different problem.\u201d Focus on the problem, not the solution.&quot;, &quot;REVEAL. [12:30\u201313:15] One click per remote. \u201cEach one is the best design \u2014 for a different problem.\u201d Focus on the problem, not the solution.&quot;, &quot;REVEAL. [12:30\u201313:15] One click per remote. \u201cEach one is the best design \u2014 for a different problem.\u201d Focus on the problem, not the solution.&quot;]"><div class="stg"><div class="cv"><p class="ab o up dsp" data-on="0-3" style="left:120px;top:100px;width:1500px;font-size:67px;color:#16130F;--d:0s;">Which one is better designed?</p><p class="ab o up dsp" data-on="4" style="left:120px;top:100px;width:1700px;font-size:50px;color:#C00000;--d:0s;">Each one is the best design — for a different problem.</p><div class="ab rc" id="rc1" style="left:120px;top:250px;width:480px;height:780px">
+ <div class="rcard2"><img class="stk2" src="img/rX_t.webp" alt="Remote A"><span class="rl">A</span></div>
+ <p class="ab o up note" data-on="1+" style="left:0;top:650px;width:480px;font-size:38px;color:#1C2FB0">Navigate and discover streaming content effortlessly.</p></div><div class="ab rc" id="rc2" style="left:720px;top:250px;width:480px;height:780px">
+ <div class="rcard2"><img class="stk2" src="img/rB_t.webp" alt="Remote B"><span class="rl">B</span></div>
+ <p class="ab o up note" data-on="2+" style="left:0;top:650px;width:480px;font-size:38px;color:#1C2FB0">Help someone unfamiliar with technology operate a TV independently.</p></div><div class="ab rc" id="rc3" style="left:1320px;top:250px;width:480px;height:780px">
+ <div class="rcard2"><img class="stk2" src="img/rA_t.webp" alt="Remote C"><span class="rl">C</span></div>
+ <p class="ab o up note" data-on="3+" style="left:0;top:650px;width:480px;font-size:38px;color:#1C2FB0">Access many television functions directly.</p></div></div></div></section>
+<section class="sc k-q" id="bridge" data-n="1" data-label="In our work too" data-notes="[&quot;Bridge. Read it once. \u201cThe remotes weren\u2019t a design problem \u2014 they were a problem problem.\u201d&quot;, &quot;Click, then straight into the Assisted Journey.&quot;]"><div class="stg"><div class="cv">
+<svg class="ab o spin" data-on="0+" data-star="24,0.55" viewBox="-100 -100 200 200" style="left:1000px;top:60px;width:1100px;height:1100px"><polygon fill="#A80000"/></svg>
+<p class="ab o up dsp" data-on="0+" style="left:120px;top:200px;width:1500px;font-size:99px;color:#FFFFFF;--d:0s;line-height:.92">Something similar happened in our work too…</p>
+<p class="ab o up body" data-on="0+" style="left:120px;top:560px;width:1100px;font-size:40px;color:#FFE3DD;--d:.5s">When the problem isn’t clear, we end up debating which solution is better.</p>
+<p class="ab o up note" data-on="1" style="left:120px;top:820px;width:1300px;font-size:56px;color:#FFD9D2;--d:0s">Here’s how it played out in the Assisted Journey.</p>
+</div></div></section>
+<section class="sc k-d" id="aj" data-n="3" data-label="Assisted Journey" data-notes="[&quot;SITUATION. [13:15\u201313:45] The brief came in as a solution: a task-based reward model, T0 to T6.&quot;, &quot;PARTICIPATION. [13:45\u201314:30] Chat+task, Progressive or Checklist? Quick vote.&quot;, &quot;PARTICIPATION. [13:45\u201314:30] Chat+task, Progressive or Checklist? Quick vote.&quot;, &quot;PARTICIPATION. [13:45\u201314:30] Chat+task, Progressive or Checklist? Quick vote.&quot;]"><div class="stg"><div class="cv">
+<div class="mo" id="aj-red" style="background:#C00000"></div>
+<p class="ab o up note" data-on="0" style="left:120px;top:140px;width:700px;font-size:44px;color:#FFD9D2;--d:0s;">We were building</p>
+<p class="ab o up dsp" data-on="0" style="left:120px;top:220px;width:820px;font-size:88px;color:#FFFFFF;--d:0s;line-height:.92">a tasks-based reward model.</p>
+<img class="mo print" id="aj-flow" src="img/ajflow.webp" alt="Task flow from T0 to T6">
+<p class="ab o up dsp" data-on="1" style="left:0;top:100px;width:1920px;text-align:center;font-size:67px;color:#16130F;--d:0s;">Which one was better?</p>
+<img class="mo print" id="aj-3" src="img/aj3.webp" alt="Three directions: Chat + task, Progressive, Checklist">
+<img class="ab o up stk scr" data-on="1" src="img/ajs1.webp" alt="Chat + tasks direction" style="left:401px;top:270px;width:294px;height:640px;rotate:-4deg;--d:0.25s">
+<p class="ab o pop scrap" data-on="1" style="left:391px;top:240px;rotate:5.6deg;font-size:38px;z-index:2;--d:0.45s">Chat + tasks</p>
+<img class="ab o up stk scr" data-on="1" src="img/ajs2.webp" alt="Progressive direction" style="left:803px;top:270px;width:314px;height:640px;rotate:1.5deg;--d:0.40s">
+<p class="ab o pop scrap" data-on="1" style="left:793px;top:240px;rotate:-2.1deg;font-size:38px;z-index:2;--d:0.60s">Progressive</p>
+<img class="ab o up stk scr" data-on="1" src="img/ajs3.webp" alt="Checklist direction" style="left:1215px;top:270px;width:314px;height:640px;rotate:-2.5deg;--d:0.55s">
+<p class="ab o pop scrap" data-on="1" style="left:1205px;top:240px;rotate:3.5deg;font-size:38px;z-index:2;--d:0.75s">Checklist</p>
+<p class="ab o up dsp" data-on="2" style="left:120px;top:100px;width:1500px;font-size:67px;color:#16130F;--d:0s;">Everything we took into testing.</p>
+<img class="mo print" id="aj-b" src="img/board.webp" alt="The full board of Assisted Journey explorations">
+<p class="ab o up note" data-on="3" style="left:0;top:70px;width:1920px;text-align:center;font-size:84px;color:#1C2FB0;line-height:1">A structured creator journey</p>
+<svg class="ab o draw" data-on="3" style="left:0;top:0;z-index:1" width="1920" height="1080" fill="none" stroke="#1C2FB0" stroke-width="4" stroke-linecap="round"><path d="M690 172 C820 186 1100 180 1230 168" pathLength="1" style="transition-delay:.3s"/>
+<path d="M880 196 C760 214 620 220 560 262 M574 236 L558 264 L590 262" pathLength="1" style="transition-delay:.6s"/><path d="M962 204 C958 222 962 238 960 262 M946 244 L960 266 L974 244" pathLength="1" style="transition-delay:.7s"/><path d="M1040 196 C1160 214 1300 220 1360 262 M1330 262 L1362 264 L1346 236" pathLength="1" style="transition-delay:.8s"/></svg><img class="ab o up stk scr" data-on="3" src="img/ajs1.webp" alt="Chat + tasks direction" style="left:420px;top:290px;width:257px;height:560px;rotate:-4deg;--d:0.90s">
+<p class="ab o pop scrap" data-on="3" style="left:408px;top:262px;rotate:5.6deg;font-size:38px;z-index:2;--d:1.10s">Chat + tasks</p><img class="ab o up stk scr" data-on="3" src="img/ajs2.webp" alt="Progressive direction" style="left:823px;top:290px;width:275px;height:560px;rotate:1.5deg;--d:1.08s">
+<p class="ab o pop scrap" data-on="3" style="left:820px;top:262px;rotate:-2.1deg;font-size:38px;z-index:2;--d:1.28s">Progressive</p><img class="ab o up stk scr" data-on="3" src="img/ajs3.webp" alt="Checklist direction" style="left:1233px;top:290px;width:275px;height:560px;rotate:-2.5deg;--d:1.26s">
+<p class="ab o pop scrap" data-on="3" style="left:1230px;top:262px;rotate:3.5deg;font-size:38px;z-index:2;--d:1.46s">Checklist</p><svg class="ab o draw" data-on="3" style="left:0;top:0;z-index:1" width="1920" height="1080" fill="none" stroke="#C00000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M440 872 C442 900 446 912 470 914 C800 920 1150 908 1470 916 C1492 914 1494 900 1496 872 M966 916 C966 930 968 936 966 944" pathLength="1" style="transition-delay:1.7s"/></svg>
+<p class="ab o up note" data-on="3" style="left:0;top:950px;width:1920px;text-align:center;font-size:64px;color:#C00000;line-height:1;--d:2.2s">Different designs. Same underlying assumption.</p>
+</div></div></section>
+<section class="sc k-c" id="cm" data-n="1" data-label="Munna &amp; Circuit" data-notes="[&quot;[14:30\u201315:00] Munna &amp; Circuit ask the obvious thing out loud.&quot;, &quot;[14:30\u201315:00] Munna &amp; Circuit ask the obvious thing out loud.&quot;]"><div class="stg"><div class="cv"><div class="ab o up cast" data-on="0+" style="left:1080px;top:330px;width:720px;height:770px;background:#C00000;--d:0s"><img src="img/munna_c.webp" alt="Munna and Circuit" style="left:-82px;top:-225px;width:862px;height:1117px"></div><div class="ab o bb t-rs pop" data-on="1" style="left:120px;top:400px;width:840px;font-size:56px;--sh:#C00000;--d:0s"><span class="type">But, what was the problem, again?</span></div></div><div class="grain"></div></div></section>
+<section class="sc k-d" id="tree" data-n="2" data-label="The question we skipped" data-notes="[&quot;[15:00\u201315:30] The branch: goal \u2192 data \u2192 HMW \u2192 three solutions. \u201cNotice how quickly we went from a number to three screens.\u201d&quot;, &quot;[15:00\u201315:30] The branch: goal \u2192 data \u2192 HMW \u2192 three solutions. \u201cNotice how quickly we went from a number to three screens.\u201d&quot;, &quot;[15:30\u201316:15] The question we skipped. That\u2019s where the real problem was.&quot;]"><div class="stg"><div class="cv">
+<div class="mo" id="g-pill" style="background:#C00000"></div>
+<p class="ab o  dsp" data-on="0+" style="left:300px;top:118px;width:1320px;font-size:48px;color:#FFFFFF;--d:0s;text-align:center">Goal: increase SG/SU</p>
+<p class="ab o up dsp" data-on="0+" style="left:300px;top:250px;width:1320px;font-size:42px;color:#16130F;--d:0.4s;text-align:center;font-weight:600">Data says: “It takes 5 posts to reach SG”</p>
+<div class="ab o" id="g-left" data-on="1+" style="left:0;top:0;width:1920px;height:1080px">
+ <svg class="ab draw" style="left:0;top:0" width="1920" height="1080"><path d="M960 330 V400 H520 V470" fill="none" stroke="#C00000" stroke-width="5" pathLength="1"/><path d="M300 610 H740 M300 610 V700 M520 610 V700 M740 610 V700" fill="none" stroke="#C00000" stroke-width="3" pathLength="1" style="transition-delay:.7s"/></svg>
+ <p class="ab dsp" id="g-hmw" style="left:220px;top:490px;width:600px;text-align:center;font-size:32px;font-weight:600">HMW help them complete 5 posts?</p>
+ <p class="ab body" style="left:200px;top:715px;width:200px;text-align:center;font-size:28px">Chat + task</p><p class="ab body" style="left:420px;top:715px;width:200px;text-align:center;font-size:28px">Progressive</p><p class="ab body" style="left:640px;top:715px;width:200px;text-align:center;font-size:28px">Checklist</p></div>
+<svg class="ab o draw" data-on="2" style="left:0;top:0" width="1920" height="1080"><path d="M960 400 H1400 V470" fill="none" stroke="#C00000" stroke-width="5" pathLength="1"/></svg>
+<p class="ab o up note" data-on="2" style="left:1100px;top:490px;width:640px;font-size:76px;color:#1C2FB0;--d:0.8s;text-align:center;line-height:1">But why are they not creating 5 posts?</p>
+
+</div></div></section>
+<section class="sc k-d" id="split" data-n="0" data-label="Two problems" data-notes="[&quot;[16:15\u201316:45] Two problems, not one: get started (AJ, building the behaviour) and build momentum (Milestones).&quot;]"><div class="stg"><div class="cv">
+<p class="ab o up dsp" data-on="0" style="left:120px;top:100px;width:1600px;font-size:67px;color:#16130F;--d:0s;">How might we help creators…</p>
+<img class="ab o up print" data-on="0" src="img/ajsplit.webp" alt="Get started with AJ, then build momentum with milestones" style="left:120px;top:250px;width:1219px;height:640px;--d:0s;"><div class="ab o up mlabel" data-on="0" style="left:120px;top:916px;width:560px;--d:0.5s"><b>Two problems, not one</b><span>Get started with AJ, then build momentum with Milestones</span></div></div></div></section>
+<section class="sc k-q" id="learn1" data-n="0" data-label="Learning" data-notes="[&quot;LEARNING. [16:45\u201317:00] Pause.&quot;]"><div class="stg"><div class="cv">
+<p class="ab o up dsp" data-on="0" style="left:120px;top:220px;width:1380px;font-size:93px;color:#FFFFFF;--d:0s;line-height:.95">We went solution-first instead of problem-first, early in the journey.</p>
+<img class="ab o peek stk" data-on="0" src="img/phineas.webp" alt="Phineas and Ferb peeking in" style="left:1300px;top:430px;width:500px;height:680px;--d:0.6s;"></div></div></section>
+<section class="sc k-r" id="r4" data-n="0" data-label="Room 3" data-notes="[&quot;Three exhibits about building on each other\u2019s thinking.&quot;]"><div class="stg"><div class="cv"><div class="ab o zm" data-on="0" style="left:1060px;top:180px;width:760px;height:760px;border-radius:50%;background:#C00000"></div><img class="ab o rise stk" data-on="0" src="img/phineas.webp" alt="Phineas &amp; Ferb" style="left:1131px;top:270px;width:618px;height:840px;rotate:0deg;--d:0.3s"><div class="ab rrule"></div>
+<p class="ab o up rnum" data-on="0" style="left:120px;top:330px">Room 03</p>
+<p class="ab o up dsp rq" data-on="0" style="left:112px;top:390px;width:900px;--d:.15s">Let’s find the <span class="rch">Inventor</span> in our work.</p>
+<p class="ab o up note" data-on="0" style="left:120px;top:880px;width:860px;font-size:52px;color:#1C2FB0;--d:.9s">Phineas &amp; Ferb — what else is possible?</p></div></div></section>
+<section class="sc k-d" id="fig" data-n="4" data-label="FigJam" data-notes="[&quot;[17:00\u201317:45] Collaboration should be fun. Ask: how would you make two cursors on a board feel like two people in a room?&quot;, &quot;[17:45\u201318:30] Let the room answer first. Then click: the familiar references \u2014 WhatsApp, Slack, Zoom reactions.&quot;, &quot;[17:45\u201318:30] Let the room answer first. Then click: the familiar references \u2014 WhatsApp, Slack, Zoom reactions.&quot;, &quot;[18:30\u201319:30] The answer came from human behaviour, not another app. Click for FigJam\u2019s digital interpretation.&quot;, &quot;[18:30\u201319:30] The answer came from human behaviour, not another app. Click for FigJam\u2019s digital interpretation.&quot;]"><div class="stg"><div class="cv"><p class="ab o up note" data-on="0" style="left:120px;top:100px;width:800px;font-size:44px;color:#BDF0D0;--d:0s;">FigJam, like Miro</p><p class="ab o up dsp" data-on="0" style="left:120px;top:170px;width:760px;font-size:58px;color:#FFFFFF;--d:0s;line-height:1">How might we make working together digitally feel more like working together in a room?</p><p class="ab o up dsp" data-on="1-2" style="left:120px;top:100px;width:1500px;font-size:67px;color:#FFFFFF;--d:0s;">What can we take reference from?</p><p class="ab o up dsp" data-on="3-4" style="left:120px;top:100px;width:800px;font-size:67px;color:#FFFFFF;--d:0s;line-height:.98">A simple gesture.<br>The high-five.</p><div class="ab o sticky2 up" data-on="0-1" style="left:980px;top:330px;rotate:-4deg;background:#F7E58C;--d:0.0s"><i></i><i></i><i style="width:55%"></i></div><div class="ab o sticky2 up" data-on="0-1" style="left:1250px;top:300px;rotate:3deg;background:#F7E58C;--d:0.08s"><i></i><i></i><i style="width:55%"></i></div><div class="ab o sticky2 up" data-on="0-1" style="left:1520px;top:350px;rotate:-2deg;background:#F7E58C;--d:0.16s"><i></i><i></i><i style="width:55%"></i></div><div class="ab o sticky2 up" data-on="0-1" style="left:1100px;top:600px;rotate:2deg;background:#F7E58C;--d:0.24s"><i></i><i></i><i style="width:55%"></i></div><div class="ab o sticky2 up" data-on="0-1" style="left:1380px;top:640px;rotate:-3deg;background:#F7E58C;--d:0.32s"><i></i><i></i><i style="width:55%"></i></div><div class="ab o sticky2 up" data-on="0-1" style="left:1650px;top:620px;rotate:4deg;background:#F7E58C;--d:0.4s"><i></i><i></i><i style="width:55%"></i></div><div class="ab o cur2" id="fA" data-on="0-3"><svg viewBox="0 0 24 24" width="46" height="46"><path d="M3 2l7 19 2.5-7.5L20 11z" fill="#1C2FB0" stroke="#fff" stroke-width="1.6"/></svg><span class="nm-a" style="background:#1C2FB0">Saurabh</span><span class="nm-b" style="background:#7B3FC4">Nayanica</span></div><div class="ab o cur2" id="fB" data-on="0-3"><svg viewBox="0 0 24 24" width="46" height="46"><path d="M3 2l7 19 2.5-7.5L20 11z" fill="#C00000" stroke="#fff" stroke-width="1.6"/></svg><span class="nm-a" style="background:#C00000">Tvisha</span><span class="nm-b" style="background:#2E7D32">Swaroop</span></div><img class="ab o up " data-on="2" src="img/fjref.webp" alt="WhatsApp, Slack and Zoom reactions" style="left:360px;top:260px;width:1360px;height:650px;--d:0s;background:#fff;border-radius:8px;box-shadow:16px 16px 0 rgba(0,0,0,.25);rotate:-1deg"><div class="ab o up" data-on="3-4" style="left:120px;top:360px;width:640px;background:#fff;padding:18px 18px 10px;border-radius:6px;box-shadow:14px 14px 0 rgba(0,0,0,.25);rotate:-1.5deg"><img src="img/hfhuman.webp" alt="Two people high-fiving" style="width:604px;height:454px;display:block"><p class="note" style="font-size:38px;color:#1C2FB0;margin-top:8px">A human behaviour.</p></div><div class="ab o zm" data-on="4" style="left:860px;top:150px;width:957px;background:#fff;padding:14px;border-radius:6px;box-shadow:14px 14px 0 rgba(0,0,0,.25);rotate:1deg;--d:.2s"><img src="img/hfdigital.webp" alt="FigJam’s cursor high-five" style="width:929px;height:747px;display:block"><p class="note" style="font-size:38px;color:#1C2FB0;margin:6px 8px 0">A digital interpretation.</p></div></div></div></section>
+<section class="sc k-q" id="fjq" data-n="1" data-label="Beyond expertise" data-notes="[&quot;[19:30\u201319:45] \u201cWhat if this idea had come from a PM? Who knows.\u201d&quot;, &quot;[19:30\u201319:45] \u201cWhat if this idea had come from a PM? Who knows.\u201d&quot;]"><div class="stg"><div class="cv">
+<p class="ab o up dsp" data-on="0+" style="left:120px;top:220px;width:1500px;font-size:99px;color:#FFFFFF;--d:0s;line-height:.92">Contributing beyond your direct expertise.</p>
+<p class="ab o up note" data-on="1" style="left:120px;top:760px;width:1200px;font-size:52px;color:#FFD9D2;--d:0s;">What if this idea had come from a PM? Who knows.</p></div></div></section>
+<section class="sc k-d" id="share" data-n="6" data-label="Share" data-notes="[&quot;PARTICIPATION. [19:45\u201320:30] Which one is better? Let people defend their pick.&quot;, &quot;[20:30\u201321:30] Principle first. Click for the solution it leads to, then the constraint it protects.&quot;, &quot;[20:30\u201321:30] Principle first. Click for the solution it leads to, then the constraint it protects.&quot;, &quot;[20:30\u201321:30] Principle first. Click for the solution it leads to, then the constraint it protects.&quot;, &quot;[21:30\u201322:30] Second principle \u2192 its solution \u2192 what not to do.&quot;, &quot;[21:30\u201322:30] Second principle \u2192 its solution \u2192 what not to do.&quot;, &quot;[21:30\u201322:30] Second principle \u2192 its solution \u2192 what not to do.&quot;]"><div class="stg"><div class="cv">
+<p class="ab o up dsp" data-on="0" style="left:120px;top:120px;width:780px;font-size:67px;color:#16130F;--d:0s;line-height:1">How might we help creators get a commission link from PDP share?</p>
+<img class="mo print" id="s-ph" src="img/sharepair.webp" alt="Two explorations: a separate commission-link widget, and product and commission links listed upfront">
+<p class="ab o up dsp" data-on="1-6" style="left:120px;top:120px;width:780px;font-size:67px;color:#16130F;--d:0s;line-height:1">Let’s write the design principles first.</p>
+<p class="ab o up dsp" data-on="1-3" style="left:120px;top:350px;width:820px;font-size:42px;color:#16130F;--d:0s;font-weight:600;line-height:1.1">Keep regular sharing as quick &amp; effortless as it is today.</p>
+<p class="ab o up note" data-on="2-3" style="left:120px;top:570px;width:820px;font-size:46px;color:#1C2FB0;--d:0s;">Show a separate widget for the commission link.</p>
+<svg class="ab o mark" data-on="2-3" style="left:0;top:0;--d:0s" width="1920" height="1080"><path d="M150 470 V550 M136 536 L150 554 L164 536" fill="none" stroke="#1C2FB0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></svg>
+
+<p class="ab o up dsp" data-on="3" style="left:120px;top:740px;width:820px;font-size:32px;color:#C00000;--d:0.3s;font-weight:700">Do not change current share behaviour.</p>
+
+<p class="ab o up dsp" data-on="4-6" style="left:120px;top:350px;width:820px;font-size:42px;color:#16130F;--d:0s;font-weight:600;line-height:1.1">Build a mental model of generating a new, different link.</p>
+<p class="ab o up note" data-on="5-6" style="left:120px;top:570px;width:820px;font-size:46px;color:#1C2FB0;--d:0s;">Generate the commission link after a tap.</p>
+<svg class="ab o mark" data-on="5-6" style="left:0;top:0;--d:0s" width="1920" height="1080"><path d="M150 470 V550 M136 536 L150 554 L164 536" fill="none" stroke="#1C2FB0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></svg>
+
+<p class="ab o up dsp" data-on="6" style="left:120px;top:740px;width:820px;font-size:32px;color:#C00000;--d:0.3s;font-weight:700">Do not populate the link upfront.</p>
+
+<div class="mo spot" id="s-spot"></div></div></div></section>
+<section class="sc k-q" id="shq" data-n="0" data-label="Principles" data-notes="[&quot;TAKEAWAY.[22:30\u201322:45]&quot;]"><div class="stg"><div class="cv"><p class="ab o up dsp" data-on="0" style="left:120px;top:220px;width:1500px;font-size:93px;color:#FFFFFF;--d:0s;line-height:.95">Agree on what makes a solution good, before agreeing on the solution.</p></div></div></section>
+<section class="sc k-d" id="ms1" data-n="0" data-label="Milestones" data-notes="[&quot;SITUATION. [22:45\u201323:30] Three reels in seven days, each scored.&quot;]"><div class="stg"><div class="cv">
+<p class="ab o up dsp" data-on="0" style="left:120px;top:120px;width:780px;font-size:67px;color:#16130F;--d:0s;line-height:1">With milestones, we wanted to help creators learn to make better reels.</p>
+<img class="ab o up print" data-on="0" src="img/mspink.webp" alt="The first milestones: scores and rejections" style="left:1000px;top:130px;width:800px;height:748px;--d:0.2s;"><div class="ab o up mlabel" data-on="0" style="left:1000px;top:904px;width:560px;--d:0.7s"><b>Milestones, first version</b><span>Scores on every reel</span></div></div></div></section>
+<section class="sc k-c" id="cms" data-n="3" data-label="Design vs Product" data-notes="[&quot;[23:30\u201324:30] One click per perspective, then \u201cwhat to do?\u201d Let the room suggest. Either role could bring either concern.&quot;, &quot;[23:30\u201324:30] One click per perspective, then \u201cwhat to do?\u201d Let the room suggest. Either role could bring either concern.&quot;, &quot;[23:30\u201324:30] One click per perspective, then \u201cwhat to do?\u201d Let the room suggest. Either role could bring either concern.&quot;, &quot;[23:30\u201324:30] One click per perspective, then \u201cwhat to do?\u201d Let the room suggest. Either role could bring either concern.&quot;]"><div class="stg"><div class="cv"><p class="ab o up dsp" data-on="0+" style="left:120px;top:100px;width:500px;font-size:112px;color:#16130F;--d:0s;">but..</p><div class="ab o up cast" data-on="0+" style="left:660px;top:360px;width:600px;height:740px;background:#C00000;--d:0s"><img src="img/phineas.webp" alt="Phineas and Ferb" style="left:-67px;top:-196px;width:699px;height:951px"></div><div class="ab o bb t-rs pop" data-on="1+" style="left:120px;top:430px;width:480px;font-size:36px;--sh:#C00000;--d:0s"><span class="who">Design</span><span class="type">Should we not show scores? It’s overwhelming &amp; confusing.</span></div><div class="ab o bb t-ls pop" data-on="2+" style="left:1320px;top:430px;width:480px;font-size:36px;--sh:#C00000;--d:0s"><span class="who">Product</span><span class="type">But then how will we educate them about a good reel?</span></div><p class="ab o pop note" data-on="3" style="left:1320px;top:800px;width:480px;font-size:64px;color:#C00000;--d:0s;">what to do?</p></div><div class="grain"></div></div></section>
+<section class="sc k-d" id="ms2" data-n="0" data-label="Milestones" data-notes="[&quot;[24:30\u201325:15] A possibility shaped by both concerns. Don\u2019t claim it produced better learning.&quot;]"><div class="stg"><div class="cv">
+<p class="ab o up dsp" data-on="0" style="left:120px;top:120px;width:780px;font-size:67px;color:#16130F;--d:0s;line-height:.95">Let’s educate only on the last reel.</p>
+<p class="ab o up note" data-on="0" style="left:120px;top:360px;width:700px;font-size:48px;color:#1C2FB0;--d:0.5s;">One option, shaped by both concerns.</p>
+<img class="ab o up print" data-on="0" src="img/mslast.webp" alt="Milestones: feedback only on the last reel" style="left:1000px;top:130px;width:400px;height:760px;--d:0.2s;"><div class="ab o up mlabel" data-on="0" style="left:1000px;top:916px;width:400px;--d:0.7s"><b>Milestones, revised</b><span>Feedback only on the last reel</span></div></div></div></section>
+<section class="sc k-q" id="msq" data-n="0" data-label="Each other’s thinking" data-notes="[&quot;TAKEAWAY.[25:15\u201325:30]&quot;]"><div class="stg"><div class="cv"><p class="ab o up dsp" data-on="0" style="left:120px;top:220px;width:1500px;font-size:112px;color:#FFFFFF;--d:0s;line-height:.92">Make use of each other’s thinking.</p></div></div></section>
+<section class="sc k-r" id="r5" data-n="0" data-label="Room 4" data-notes="[&quot;Attachment to our own ideas.&quot;]"><div class="stg"><div class="cv"><div class="ab o zm" data-on="0" style="left:1060px;top:180px;width:760px;height:760px;border-radius:50%;background:#C00000"></div><img class="ab o rise stk" data-on="0" src="img/sherlock.webp" alt="Sherlock &amp; Watson" style="left:1107px;top:330px;width:667px;height:780px;rotate:0deg;--d:0.3s"><div class="ab rrule"></div>
+<p class="ab o up rnum" data-on="0" style="left:120px;top:330px">Room 04</p>
+<p class="ab o up dsp rq" data-on="0" style="left:112px;top:390px;width:900px;--d:.15s">Let’s find the <span class="rch">Investigator</span> in our work.</p>
+<p class="ab o up note" data-on="0" style="left:120px;top:880px;width:860px;font-size:52px;color:#1C2FB0;--d:.9s">Sherlock &amp; Watson — what are we missing?</p></div></div></section>
+<section class="sc k-d" id="coke" data-n="6" data-label="New Coke" data-notes="[&quot;SITUATION. [25:30\u201326:15] Click for the plan. Ask: what would you ask users before launching?&quot;, &quot;SITUATION. [25:30\u201326:15] Click for the plan. Ask: what would you ask users before launching?&quot;, &quot;[26:15\u201326:30] New Coke. Let it land.&quot;, &quot;[26:30\u201327:00] About 2 lakh (~200,000) taste tests. Most picked the new taste. The test answered the question it asked.&quot;, &quot;[26:30\u201327:00] About 2 lakh (~200,000) taste tests. Most picked the new taste. The test answered the question it asked.&quot;, &quot;[27:00\u201327:30] People weren\u2019t only buying a taste \u2014 they were attached to \u201cmy Coke.\u201d Don\u2019t say the tests were rigged; they measured a narrower question.&quot;, &quot;[27:00\u201327:30] People weren\u2019t only buying a taste \u2014 they were attached to \u201cmy Coke.\u201d Don\u2019t say the tests were rigged; they measured a narrower question.&quot;]"><div class="stg"><div class="cv">
+<p class="ab o up dsp" data-on="0-1" style="left:120px;top:120px;width:780px;font-size:67px;color:#16130F;--d:0s;line-height:.92">Imagine you’re in 1985.</p>
+<p class="ab o up body" data-on="0-1" style="left:120px;top:330px;width:700px;font-size:40px;color:#3F3A35;--d:0.3s;">Coca-Cola was gradually losing its market-share advantage over Pepsi.</p>
+<p class="ab o up dsp" data-on="1" style="left:120px;top:480px;width:740px;font-size:48px;color:#C00000;--d:0s;font-weight:600;line-height:1.05">So it is making a better-tasting formula to win consumers back.</p>
+<img class="ab o up stk" data-on="0-1" src="img/cokepair_t.webp" alt="Coca-Cola and Pepsi bottles" style="left:1180px;top:120px;width:400px;height:829px;--d:0s;rotate:3deg">
+
+<svg class="ab o spin" data-on="2" data-star="24,0.55" viewBox="-100 -100 200 200" style="left:340px;top:-80px;width:1240px;height:1240px"><polygon fill="#A80000"/></svg>
+<img class="ab o land stk" data-on="2" src="img/newcoke.webp" alt="New Coke" style="left:400px;top:190px;width:1120px;height:630px;rotate:-3deg;object-fit:cover">
+<p class="ab o up dsp" data-on="3-4" style="left:120px;top:120px;width:780px;font-size:67px;color:#16130F;--d:0s;line-height:1">“We have a new Coke. Which Coke tastes better?”</p>
+<svg class="ab o zm " data-on="3-4" data-star="20,0.5" viewBox="-100 -100 200 200" style="left:990px;top:330px;width:460px;height:460px"><polygon fill="#C00000"/></svg>
+<img class="ab o zm stk" data-on="3-4" src="img/newcan_t.webp" alt="New Coke can" style="left:1080px;top:420px;width:310px;height:572px;--d:0s;rotate:-6deg">
+<img class="ab o up stk" data-on="3-4" src="img/bottle_t.webp" alt="Original Coca-Cola bottle" style="left:1480px;top:152px;width:236px;height:840px;--d:0s;rotate:4deg">
+<p class="ab o pop dsp" data-on="4" style="left:120px;top:560px;width:500px;font-size:144px;color:#C00000;--d:0s;line-height:1">~2L</p>
+<p class="ab o up note" data-on="4" style="left:124px;top:760px;width:500px;font-size:52px;color:#1C2FB0;--d:0.3s;">picked new</p>
+<p class="ab o up dsp" data-on="5-6" style="left:120px;top:120px;width:780px;font-size:67px;color:#16130F;--d:0s;line-height:.95">Within 79 days, old Coca-Cola was back.</p>
+<img class="ab o up print" data-on="5-6" src="img/coke6.webp" alt="Coca-Cola Classic six-pack" style="left:1000px;top:130px;width:800px;height:610px;--d:0.2s;">
+<p class="ab o up note" data-on="6" style="left:120px;top:420px;width:700px;font-size:52px;color:#1C2FB0;--d:0s;">People weren’t only buying a taste — they were attached to “my Coke.”</p>
+</div></div></section>
+<section class="sc k-d" id="ce" data-n="3" data-label="Content Evaluator" data-notes="[&quot;[27:30\u201328:00] The belief we started with. Ask: sound familiar?&quot;, &quot;[28:00\u201328:30] Many explorations \u2014 all of the same belief.&quot;, &quot;[28:30\u201329:30] Visual cues read as generic do\u2019s and don\u2019ts \u2014 a mental model creators already had. The specific text felt like it was about \u201cmy reel.\u201d Like \u201cmy Coke.\u201d&quot;, &quot;[28:30\u201329:30] Visual cues read as generic do\u2019s and don\u2019ts \u2014 a mental model creators already had. The specific text felt like it was about \u201cmy reel.\u201d Like \u201cmy Coke.\u201d&quot;]"><div class="stg"><div class="cv">
+<p class="ab o up dsp" data-on="0" style="left:120px;top:120px;width:780px;font-size:72px;color:#16130F;--d:0s;line-height:.98">In CE we had a strong conviction: nobody reads text, we should show visuals!</p>
+<img class="mo print" id="ce-1" src="img/ce1.webp" alt="Content Evaluator, visual-first screen">
+<p class="ab o up dsp" data-on="1" style="left:120px;top:100px;width:1500px;font-size:67px;color:#16130F;--d:0s;line-height:1">We started exploring a lot of other ways of showing the same visuals..</p>
+<div class="ab o reveal" data-on="1" style="left:148px;top:300px;width:1624px;height:562px"><img src="img/ce5.webp" alt="Five explorations of the same visuals" style="width:1624px;height:562px"></div>
+<p class="ab o up dsp" data-on="2" style="left:120px;top:100px;width:1700px;font-size:67px;color:#16130F;--d:0s;">Which one is better designed?</p>
+<p class="ab o up dsp" data-on="3" style="left:120px;top:100px;width:1700px;font-size:67px;color:#16130F;--d:0s;">Confusion with a pre-built behaviour.</p>
+<img class="ab o up print" data-on="2-3" src="img/ceconf.webp" alt="Visual tips versus specific text" style="left:588px;top:220px;width:744px;height:714px;--d:0s;">
+<p class="ab o up note" data-on="3" style="left:120px;top:440px;width:420px;font-size:40px;color:#1C2FB0;--d:0.4s;">Visual cues read as generic do’s and don’ts — a mental model creators already had.</p>
+<p class="ab o up note" data-on="3" style="left:1380px;top:440px;width:420px;font-size:40px;color:#1C2FB0;--d:0.8s;">The specific text felt like it was about “my reel.” Like “my Coke.”</p>
+</div></div></section>
+<section class="sc k-d" id="desire" data-n="2" data-label="Desire path" data-notes="[&quot;[29:30\u201330:00] \u201cWe designed a path. Users chose a different one.\u201d We were attached to our path.&quot;, &quot;[29:30\u201330:00] \u201cWe designed a path. Users chose a different one.\u201d We were attached to our path.&quot;, &quot;[29:30\u201330:00] \u201cWe designed a path. Users chose a different one.\u201d We were attached to our path.&quot;]"><div class="stg"><img class="full" src="img/desire.webp" alt="A paved path with a worn shortcut across the grass"><svg class="full dp" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path class="plan" d="M120 640 L1240 300 L700 165 L0 82" pathLength="1"/><path class="walk" d="M120 640 C260 520 420 420 470 300 C500 220 400 170 400 110 C400 70 340 50 330 30" pathLength="1"/></svg><div class="cv">
+<p class="ab o up dsp" data-on="1-2" style="left:120px;top:820px;width:1200px;font-size:67px;color:#FFFFFF;--d:0s;text-shadow:0 4px 30px rgba(0,0,0,.6)">We designed a path.</p>
+<p class="ab o up dsp" data-on="2" style="left:120px;top:920px;width:1300px;font-size:67px;color:#FFD2C9;--d:0s;text-shadow:0 4px 30px rgba(0,0,0,.6)">Users chose a different one.</p></div></div></section>
+<section class="sc k-c" id="csw" data-n="2" data-label="Sherlock &amp; Watson" data-notes="[&quot;TAKEAWAY. [30:00\u201330:30] Read the headline. Then Watson\u2019s line, then Sherlock\u2019s answer.&quot;, &quot;TAKEAWAY. [30:00\u201330:30] Read the headline. Then Watson\u2019s line, then Sherlock\u2019s answer.&quot;, &quot;TAKEAWAY. [30:00\u201330:30] Read the headline. Then Watson\u2019s line, then Sherlock\u2019s answer.&quot;]"><div class="stg"><div class="cv"><div class="ab o up cast" data-on="0+" style="left:580px;top:330px;width:760px;height:770px;background:#C00000;--d:0s"><img src="img/sherlock.webp" alt="Sherlock and Watson" style="left:-74px;top:-270px;width:890px;height:1040px"></div><div class="ab o bb t-ls pop" data-on="1+" style="left:1400px;top:400px;width:400px;font-size:41px;--sh:#C00000;--d:0s"><span class="who">Watson</span><span class="type">But we both agreed this would work.</span></div><div class="ab o bb t-rs pop" data-on="2" style="left:120px;top:400px;width:400px;font-size:44px;--sh:#C00000;--d:0s"><span class="who">Sherlock</span><span class="type">That’s not evidence that it will.</span></div></div><div class="grain"></div></div></section>
+<section class="sc k-q" id="bias" data-n="1" data-label="Shared bias" data-notes="[&quot;TAKEAWAY. [30:00\u201330:30] Read the headline. Then Watson\u2019s line, then Sherlock\u2019s answer.&quot;, &quot;TAKEAWAY. [30:00\u201330:30] Read the headline. Then Watson\u2019s line, then Sherlock\u2019s answer.&quot;]"><div class="stg"><div class="cv">
+<p class="ab o up dsp" data-on="0+" style="left:120px;top:220px;width:1500px;font-size:99px;color:#FFFFFF;--d:0s;line-height:.93">Don’t let alignment with each other turn into a shared bias.</p>
+<p class="ab o up note" data-on="1" style="left:120px;top:780px;width:1200px;font-size:56px;color:#FFD9D2;--d:0s;">Keep questioning what you both believe.</p></div></div></section>
+<section class="sc k-r" id="r6" data-n="0" data-label="Room 5" data-notes="[&quot;When things get difficult.&quot;]"><div class="stg"><div class="cv"><div class="ab o zm" data-on="0" style="left:1060px;top:180px;width:760px;height:760px;border-radius:50%;background:#C00000"></div><img class="ab o rise stk" data-on="0" src="img/munna_c.webp" alt="Munna &amp; Circuit" style="left:1116px;top:270px;width:648px;height:840px;rotate:0deg;--d:0.3s"><div class="ab rrule"></div>
+<p class="ab o up rnum" data-on="0" style="left:120px;top:330px">Room 05</p>
+<p class="ab o up dsp rq" data-on="0" style="left:112px;top:390px;width:900px;--d:.15s">Let’s find the <span class="rch">Improviser</span> in our work.</p>
+<p class="ab o up note" data-on="0" style="left:120px;top:880px;width:860px;font-size:52px;color:#1C2FB0;--d:.9s">Munna &amp; Circuit — what can we still do?</p></div></div></section>
+<section class="sc k-q" id="ready" data-n="1" data-label="Ready to build" data-notes="[&quot;[30:30\u201331:15] Read the top deadpan. Then Munna &amp; Circuit. Original workshop copy, not a film quote.&quot;, &quot;[30:30\u201331:15] Read the top deadpan. Then Munna &amp; Circuit. Original workshop copy, not a film quote.&quot;]"><div class="stg"><div class="cv">
+<p class="ab o up note" data-on="0+" style="left:120px;top:150px;width:600px;font-size:60px;color:#6B635C;--d:0s;">woah..</p>
+<p class="ab o up dsp" data-on="0+" style="left:120px;top:220px;width:1700px;font-size:83px;color:#16130F;--d:0s;line-height:.95">Everything seems good to go..</p>
+<div class="ab o ticks" data-on="0+" style="left:120px;top:520px"><span class="tk" style="--d:0.4s"><b>✓</b>WS closed</span><i>→</i><span class="tk" style="--d:1s"><b>✓</b>Design done</span><i>→</i><span class="tk" style="--d:1.6s"><b>✓</b>UT done</span></div>
+<p class="ab o up note" data-on="1" style="left:120px;top:780px;width:1200px;font-size:80px;color:#1C2FB0;--d:0s;">We’re ready to build. Right?</p></div></div></section>
+<section class="sc k-c" id="cmt" data-n="1" data-label="Munna &amp; Circuit" data-notes="[&quot;[30:30\u201331:15] Read the top deadpan. Then Munna &amp; Circuit. Original workshop copy, not a film quote.&quot;, &quot;[30:30\u201331:15] Read the top deadpan. Then Munna &amp; Circuit. Original workshop copy, not a film quote.&quot;]"><div class="stg"><div class="cv"><div class="ab o up cast" data-on="0+" style="left:120px;top:330px;width:720px;height:770px;background:#C00000;--d:0s"><img src="img/munna_c.webp" alt="Munna and Circuit" style="left:-82px;top:-225px;width:862px;height:1117px"></div><div class="ab o bb t-ls pop" data-on="1" style="left:920px;top:430px;width:840px;font-size:47px;--sh:#C00000;--d:0s"><span class="type">Bhai, tech se baat hui. Ye possible nahi hai. Kuch simpler kar sakte hain?</span></div></div><div class="grain"></div></div></section>
+<section class="sc k-d" id="cons" data-n="3" data-label="Constraints" data-notes="[&quot;[31:15\u201332:15] \u201cDesigners don\u2019t have a problem with constraints. They often help us think better. But when they come after we\u2019ve explored, aligned and tested, we might need to rethink the experience altogether.\u201d&quot;, &quot;[31:15\u201332:15] \u201cDesigners don\u2019t have a problem with constraints. They often help us think better. But when they come after we\u2019ve explored, aligned and tested, we might need to rethink the experience altogether.\u201d&quot;, &quot;PARTICIPATION. [32:15\u201333:15] Vote A or B. Then the line in blue.&quot;, &quot;PARTICIPATION. [32:15\u201333:15] Vote A or B. Then the line in blue.&quot;]"><div class="stg"><div class="cv">
+<p class="ab o up dsp" data-on="0-1" style="left:120px;top:100px;width:1700px;font-size:67px;color:#16130F;--d:0s;">The same constraint. Two different outcomes.</p>
+<img class="ab o up print" data-on="0-1" src="img/constraints.webp" alt="Constraints before design versus constraints after design" style="left:430px;top:240px;width:1060px;height:650px;--d:0s;">
+<svg class="ab o mark" data-on="1" style="left:0;top:0;--d:0.2s" width="1920" height="1080"><path d="M920.5 447.3 L954.9 482.7 L968.8 526.5 L969.0 571.7 L955.6 615.4 L945.7 660.8 L914.7 700.3 L870.6 730.6 L823.3 756.3 L769.4 770.1 L714.5 775.0 L659.0 779.8 L603.6 772.8 L558.2 747.0 L506.0 728.7 L478.5 689.2 L453.2 650.6 L442.2 607.8 L421.2 564.2 L434.8 518.8 L452.9 474.7 L488.1 437.4 L535.1 410.9 L578.2 382.0 L629.3 362.2 L685.4 359.3 L742.6 347.5 L795.0 366.3 L842.6 387.9 L894.4 407.0 L919.8 447.7 L959.1 481.3 L965.4 527.0 L970.4 571.7" fill="none" stroke="#1C2FB0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></svg>
+<svg class="ab o mark" data-on="1" style="left:0;top:0;--d:0.9s" width="1920" height="1080"><path d="M1454.5 440.8 L1481.4 481.2 L1495.6 525.7 L1483.6 571.6 L1484.5 616.7 L1461.5 658.4 L1432.6 697.8 L1388.0 726.2 L1342.6 752.2 L1292.4 773.1 L1236.7 778.3 L1180.8 781.0 L1129.3 764.8 L1080.1 747.2 L1029.1 727.8 L997.5 690.9 L970.3 652.3 L951.3 609.8 L955.2 564.3 L969.3 521.1 L976.5 475.3 L1010.5 437.7 L1049.7 403.8 L1097.7 378.1 L1149.0 355.3 L1207.1 355.6 L1264.1 350.4 L1317.0 366.3 L1368.9 382.5 L1414.3 408.7 L1444.8 446.1 L1466.2 486.3 L1487.8 526.9 L1495.5 571.7" fill="none" stroke="#C00000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></svg>
+<p class="ab o up note" data-on="1" style="left:120px;top:930px;width:760px;font-size:44px;color:#1C2FB0;--d:0.4s;">Constraints guide our thinking.</p>
+<p class="ab o up note" data-on="1" style="left:1040px;top:930px;width:800px;font-size:44px;color:#C00000;--d:1.1s;">Constraints can invalidate our thinking.</p>
+<p class="ab o up dsp" data-on="2-3" style="left:120px;top:100px;width:1500px;font-size:67px;color:#16130F;--d:0s;">Which would you scope out?</p>
+<img class="ab o up print" data-on="2-3" src="img/house.webp" alt="A house: A, remove the courtyard; B, replace the expensive marble" style="left:120px;top:240px;width:1380px;height:645px;--d:0s;">
+<p class="ab o up note" data-on="3" style="left:120px;top:915px;width:1680px;font-size:46px;color:#1C2FB0;--d:0s;">Are we removing a design element, or the value it was designed to deliver?</p></div></div></section>
+<section class="sc k-q" id="tq" data-n="0" data-label="Trade-offs" data-notes="[&quot;TAKEAWAY. [33:15\u201333:30] Protect the value, not the element.&quot;]"><div class="stg"><div class="cv"><p class="ab o up dsp" data-on="0" style="left:120px;top:220px;width:1500px;font-size:93px;color:#FFFFFF;--d:0s;line-height:.95">Don’t change fundamental things when it comes to giving up or trading off.</p></div></div></section>
+<section class="sc k-q" id="clr" data-n="3" data-label="Leadership review" data-notes="[&quot;[33:30\u201334:30] Play leadership yourself. Click through: you look at your designer\u2026 your designer looks at you. Let the laugh land, then the serious point.&quot;, &quot;[33:30\u201334:30] Play leadership yourself. Click through: you look at your designer\u2026 your designer looks at you. Let the laugh land, then the serious point.&quot;, &quot;[33:30\u201334:30] Play leadership yourself. Click through: you look at your designer\u2026 your designer looks at you. Let the laugh land, then the serious point.&quot;, &quot;[33:30\u201334:30] Play leadership yourself. Click through: you look at your designer\u2026 your designer looks at you. Let the laugh land, then the serious point.&quot;]"><div class="stg"><div class="cv">
+<p class="ab o lt2" data-on="0+" style="left:0;top:80px;width:1920px;text-align:center;font-size:34px">And then we enter a leadership review.</p>
+<p class="ab o up pj" data-on="0+" style="left:0;top:144px;width:1920px;text-align:center;font-size:64px;color:#1C2FB0;--d:.4s">“Why have we taken this approach?”</p>
+<img class="ab o up stk" data-on="1+" src="img/pnf_t.webp" alt="Phineas and Ferb looking at each other" style="left:704px;top:454px;width:450px;height:545px">
+<p class="ab o pop lt2" data-on="2+" style="left:908px;top:418px;font-size:82px;color:#d9d1c7">?</p>
+<p class="ab o up lt2" data-on="2+" style="left:319px;top:700px;font-size:32px">You look at your designer</p>
+<p class="ab o up lt2" data-on="3" style="left:1202px;top:883px;width:445px;font-size:32px">Your designer looks at you!</p></div></div></section>
+<section class="sc k-q" id="own" data-n="2" data-label="Ownership" data-notes="[&quot;leadership (earlier deck)&quot;, &quot;leadership (earlier deck)&quot;, &quot;TAKEAWAY.[34:30\u201334:45]&quot;]"><div class="stg"><div class="cv">
+<p class="ab o morph" data-on="0-1" style="left:120px;top:200px"><span class="w"><span class="a">Our</span><span class="t">Their</span></span> decision.<br><span class="w"><span class="a">Our</span><span class="t">Their</span></span> approach.<br><span class="w"><span class="a">Our</span><span class="t">Their</span></span> UTs.<br><span class="w"><span class="a">Our</span><span class="t">Their</span></span> design.</p>
+<p class="ab o up note" data-on="0" style="left:120px;top:110px;width:600px;font-size:44px;color:#1C2FB0;--d:0s;">Before the review</p>
+<p class="ab o up note" data-on="1" style="left:120px;top:110px;width:600px;font-size:44px;color:#C00000;--d:0s;">When questioned</p>
+<p class="ab o up dsp" data-on="2" style="left:120px;top:220px;width:1500px;font-size:102px;color:#FFFFFF;--d:0s;line-height:.92">Divide the responsibilities, not the ownership.</p></div></div></section>
+<section class="sc k-r" id="r7" data-n="0" data-label="Room 6" data-notes="[&quot;Bring it home.&quot;]"><div class="stg"><div class="cv"><div class="ab o zm" data-on="0" style="left:1060px;top:180px;width:760px;height:760px;border-radius:50%;background:#C00000"></div><div class="ab o ride loop4" data-on="0" style="left:1200px;top:250px;width:480px;height:680px;--d:0.2s;"><img class="stk" src="img/jai.webp" alt="Jai and Veeru"><img class="stk" src="img/sherlock.webp" alt="Sherlock and Watson"><img class="stk" src="img/phineas.webp" alt="Phineas and Ferb"><img class="stk" src="img/munna_c.webp" alt="Munna and Circuit"></div><div class="ab rrule"></div>
+<p class="ab o up rnum" data-on="0" style="left:120px;top:330px">Room 06</p>
+<p class="ab o up dsp rq" data-on="0" style="left:112px;top:390px;width:900px;--d:.15s">Let’s see what great looks like.</p>
+<p class="ab o up note" data-on="0" style="left:120px;top:880px;width:860px;font-size:52px;color:#1C2FB0;--d:.9s">All four, together.</p></div></div></section>
+<section class="sc k-q" id="cheat" data-n="0" data-label="Cheat-code" data-notes="[&quot;[34:45\u201336:15] TAKEAWAY \u2014 the one to screenshot. Ask the closing question and take two or three answers.&quot;]"><div class="stg"><div class="cv"><p class="ab o up dsp" data-on="0" style="left:120px;top:100px;width:1500px;font-size:67px;color:#16130F;--d:0s;">Great Collaborations</p><p class="ab o up note" data-on="0" style="left:120px;top:190px;width:600px;font-size:44px;color:#1C2FB0;--d:0s;">The cheat-code</p><div class="ab o up" data-on="0" style="left:120px;top:300px;width:400px;height:330px;background:#C00000;border-radius:6px;overflow:hidden;--d:0.0s"><img src="img/jai.webp" alt="Jai &amp; Veeru" style="position:absolute;left:50%;bottom:0;height:300px;width:auto;translate:-50% 0"></div><p class="ab o up dsp" data-on="0" style="left:120px;top:650px;width:400px;font-size:32px;color:#16130F;--d:0.0s;font-weight:700;line-height:1.05">Finding direction together.</p><p class="ab o up body" data-on="0" style="left:120px;top:750px;width:390px;font-size:26px;color:#4A443F;--d:0.0s;">Understand what matters. Move ahead with shared conviction.</p><div class="ab o up" data-on="0" style="left:550px;top:300px;width:400px;height:330px;background:#C00000;border-radius:6px;overflow:hidden;--d:0.12s"><img src="img/sherlock.webp" alt="Sherlock &amp; Watson" style="position:absolute;left:50%;bottom:0;height:300px;width:auto;translate:-50% 0"></div><p class="ab o up dsp" data-on="0" style="left:550px;top:650px;width:400px;font-size:32px;color:#16130F;--d:0.12s;font-weight:700;line-height:1.05">Discovering together.</p><p class="ab o up body" data-on="0" style="left:550px;top:750px;width:390px;font-size:26px;color:#4A443F;--d:0.12s;">Look for the unknowns. Discover the problems beneath the problems.</p><div class="ab o up" data-on="0" style="left:980px;top:300px;width:400px;height:330px;background:#C00000;border-radius:6px;overflow:hidden;--d:0.24s"><img src="img/phineas.webp" alt="Phineas &amp; Ferb" style="position:absolute;left:50%;bottom:0;height:300px;width:auto;translate:-50% 0"></div><p class="ab o up dsp" data-on="0" style="left:980px;top:650px;width:400px;font-size:32px;color:#16130F;--d:0.24s;font-weight:700;line-height:1.05">Creating together.</p><p class="ab o up body" data-on="0" style="left:980px;top:750px;width:390px;font-size:26px;color:#4A443F;--d:0.24s;">Build on each other’s ideas. Create something neither of you could alone.</p><div class="ab o up" data-on="0" style="left:1410px;top:300px;width:400px;height:330px;background:#C00000;border-radius:6px;overflow:hidden;--d:0.36s"><img src="img/munna_c.webp" alt="Munna &amp; Circuit" style="position:absolute;left:50%;bottom:0;height:300px;width:auto;translate:-50% 0"></div><p class="ab o up dsp" data-on="0" style="left:1410px;top:650px;width:400px;font-size:32px;color:#16130F;--d:0.36s;font-weight:700;line-height:1.05">Making it work together.</p><p class="ab o up body" data-on="0" style="left:1410px;top:750px;width:390px;font-size:26px;color:#4A443F;--d:0.36s;">Know what to change, what to protect and what to own together.</p><p class="ab o up dsp" data-on="0" style="left:120px;top:920px;width:1680px;font-size:37px;color:#C00000;--d:0.8s;font-weight:600">What’s one thing you’d like to do differently in your next WS with your designer?</p></div></div></section>
+<section class="sc k-q" id="nat" data-n="4" data-label="And almost naturally" data-notes="[&quot;[36:15\u201337:00] One row per click. The Meesho values aren\u2019t a separate effort \u2014 they show up when we collaborate this way.&quot;, &quot;[36:15\u201337:00] One row per click. The Meesho values aren\u2019t a separate effort \u2014 they show up when we collaborate this way.&quot;, &quot;[36:15\u201337:00] One row per click. The Meesho values aren\u2019t a separate effort \u2014 they show up when we collaborate this way.&quot;, &quot;[36:15\u201337:00] One row per click. The Meesho values aren\u2019t a separate effort \u2014 they show up when we collaborate this way.&quot;, &quot;[36:15\u201337:00] One row per click. The Meesho values aren\u2019t a separate effort \u2014 they show up when we collaborate this way.&quot;]"><div class="stg"><div class="cv"><p class="ab o up note" data-on="0+" style="left:120px;top:90px;width:1200px;font-size:64px;color:#FFD9D2;--d:0s;">And almost naturally…</p><div class="ab o up nrow" data-on="1+" style="top:230px"><p class="dsp" style="font-size:77px;color:#fff;line-height:1">User First.</p><p class="body" style="font-size:30px;color:#FFE3DD;width:640px">Questioning our own designs when users challenge us.</p></div><div class="ab o up nrow" data-on="2+" style="top:420px"><p class="dsp" style="font-size:77px;color:#fff;line-height:1">Thought 10x.</p><p class="body" style="font-size:30px;color:#FFE3DD;width:640px">Discovering opportunities beyond our initial requirement.</p></div><div class="ab o up nrow" data-on="3+" style="top:610px"><p class="dsp" style="font-size:77px;color:#fff;line-height:1">Think Long Term.</p><p class="body" style="font-size:30px;color:#FFE3DD;width:640px">Understanding the individual KR within the larger user journey.</p></div><div class="ab o up nrow" data-on="4+" style="top:800px"><p class="dsp" style="font-size:77px;color:#fff;line-height:1">Light Speed.</p><p class="body" style="font-size:30px;color:#FFE3DD;width:640px">Reducing avoidable work to focus on meaningful possibilities.</p></div></div></div></section>
+<section class="sc k-q" id="fin" data-n="1" data-label="Two minds. One product." data-notes="[&quot;[37:00\u201337:15] Thank you. QR / Q&amp;A if time.&quot;, &quot;[37:00\u201337:15] Thank you. QR / Q&amp;A if time.&quot;]"><div class="stg"><div class="cv">
+<p class="ab o up dsp xl" data-on="0+" style="left:120px;top:90px;width:1600px;font-size:160px;color:#C00000;--d:0s;line-height:.86">Two minds.<br>One product.</p>
+<p class="ab o pop note" data-on="1" style="left:1500px;top:150px;width:400px;font-size:64px;color:#1C2FB0;--d:0s;">FIN :)</p>
+<div class="ab o up cast" data-on="0+" style="left:120px;top:690px;width:398px;height:290px;background:#C00000;--d:0.30s"><img src="img/jai.webp" alt="Jai &amp; Veeru" style="left:-26px;top:-112px;width:464px;height:657px"></div><p class="ab o castl" data-on="0+" style="left:120px;top:994px;width:398px;color:#6B635C;--d:0.70s">The Navigator</p><div class="ab o up cast" data-on="0+" style="left:548px;top:690px;width:398px;height:290px;background:#C00000;--d:0.42s"><img src="img/sherlock.webp" alt="Sherlock &amp; Watson" style="left:11px;top:-140px;width:368px;height:430px"></div><p class="ab o castl" data-on="0+" style="left:548px;top:994px;width:398px;color:#6B635C;--d:0.82s">The Investigator</p><div class="ab o up cast" data-on="0+" style="left:975px;top:690px;width:398px;height:290px;background:#C00000;--d:0.54s"><img src="img/phineas.webp" alt="Phineas &amp; Ferb" style="left:7px;top:-114px;width:366px;height:498px"></div><p class="ab o castl" data-on="0+" style="left:975px;top:994px;width:398px;color:#6B635C;--d:0.94s">The Inventor</p><div class="ab o up cast" data-on="0+" style="left:1402px;top:690px;width:398px;height:290px;background:#C00000;--d:0.66s"><img src="img/munna_c.webp" alt="Munna &amp; Circuit" style="left:-25px;top:-128px;width:437px;height:566px"></div><p class="ab o castl" data-on="0+" style="left:1402px;top:994px;width:398px;color:#6B635C;--d:1.06s">The Improviser</p></div></div></section>
+<div id="notes" role="status"><b><span id="nT"></span><span id="nC"></span></b><span id="nX"></span></div>
+<script>
+(()=>{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const scenes=$$('.sc');let total=0;
+scenes.forEach(sc=>{sc.n=+sc.dataset.n;sc.start=total;total+=sc.n+1;sc.style.height=`calc(${sc.n+1} * 100svh)`;
+  for(let i=0;i<=sc.n;i++){const m=document.createElement('i');m.className='snap';m.style.top=`calc(${i} * 100svh)`;sc.append(m)}
+  sc.els=$$('#'+sc.id+' [data-on]').map(e=>({e,rs:e.dataset.on.split(',').map(t=>t.endsWith('+')?[+t.slice(0,-1),1e9]:t.includes('-')?t.split('-').map(Number):[+t,+t])}));
+  sc.notes=JSON.parse(sc.dataset.notes||'[]');sc.b=-1});
+function fit(){const k=Math.min(innerWidth/1920,innerHeight/1080);document.documentElement.style.setProperty('--k',k)}
+function setB(sc,b){if(sc.b===b)return;sc.b=b;sc.dataset.b=b;sc.els.forEach(({e,rs})=>e.classList.toggle('on',rs.some(([a,z])=>b>=a&&b<=z)))}
+let g=0;
+function cur(){return Math.max(0,Math.min(total-1,Math.round(scrollY/innerHeight)))}
+function update(){g=cur();scenes.forEach(sc=>setB(sc,g<sc.start?-1:Math.min(sc.n,g-sc.start)));
+  $('#prog').style.width=(g/(total-1)*100)+'%';$('#hint').classList.toggle('off',g>0);notes()}
+function notes(){const sc=scenes.find(s=>g>=s.start&&g<=s.start+s.n);if(!sc)return;const i=g-sc.start;$('#nT').textContent=sc.dataset.label;$('#nC').textContent=`${g+1} / ${total}`;$('#nX').textContent=sc.notes[i]||sc.notes[sc.notes.length-1]||''}
+function go(i){i=Math.max(0,Math.min(total-1,i));anim=performance.now()+700;window.scrollTo({top:i*innerHeight,behavior:RM?'auto':'smooth'})}
+let anim=0,settle=0;
+addEventListener('scroll',()=>{requestAnimationFrame(update);clearTimeout(settle);settle=setTimeout(()=>{if(performance.now()<anim)return;const t=Math.round(scrollY/innerHeight)*innerHeight;if(Math.abs(scrollY-t)>2)go(Math.round(scrollY/innerHeight))},200)},{passive:true});
+// one beat per gesture: wheel, trackpad, touch
+let lockT=0,lastT=0,prevD=0,acc=0;
+addEventListener('wheel',e=>{if(e.ctrlKey)return;e.preventDefault();const now=performance.now(),d=Math.abs(e.deltaY)>Math.abs(e.deltaX)?e.deltaY:e.deltaX;
+  const fresh=now-lastT>160||Math.abs(d)>Math.abs(prevD)*1.6+4;lastT=now;prevD=d;
+  if(now<lockT||!fresh&&acc===0)return;acc+=d;
+  if(Math.abs(acc)>=24){go(cur()+(acc>0?1:-1));acc=0;lockT=now+650}},{passive:false});
+let ty=null;
+addEventListener('touchstart',e=>{ty=e.touches[0].clientY},{passive:true});
+addEventListener('touchmove',e=>{if(ty!==null)e.preventDefault()},{passive:false});
+addEventListener('touchend',e=>{if(ty===null)return;const dy=ty-e.changedTouches[0].clientY;ty=null;if(Math.abs(dy)>40)go(cur()+(dy>0?1:-1))},{passive:true});
+addEventListener('resize',()=>{fit();go(g)});
+addEventListener('keydown',e=>{if(e.metaKey||e.ctrlKey||e.altKey)return;const k=e.key;
+  if(['ArrowRight','ArrowDown','PageDown',' ','Enter'].includes(k)){e.preventDefault();go(cur()+(e.shiftKey&&k===' '?-1:1))}
+  else if(['ArrowLeft','ArrowUp','PageUp'].includes(k)){e.preventDefault();go(cur()-1)}
+  else if(k==='Home'){e.preventDefault();go(0)}else if(k==='End'){e.preventDefault();go(total-1)}
+  else if(k==='f'||k==='F'){try{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen().catch(()=>{})}catch(_){}}
+  else if(k==='n'||k==='N'){$('#notes').classList.toggle('show')}
+  else if(k==='Escape'){$('#notes').classList.remove('show')}});
+setTimeout(()=>$('#tips').classList.add('off'),6000);
+document.addEventListener('mousemove',()=>{const t=$('#tips');if(t.classList.contains('off')&&!t.dataset.shown){t.dataset.shown=1;t.classList.remove('off');setTimeout(()=>t.classList.add('off'),3500)}},{once:false});
+$$('.type').forEach(el=>{const w=el.textContent.split(/(\s+)/);el.textContent='';let i=0;w.forEach(x=>{if(/^\s+$/.test(x)){el.append(x)}else if(x){const s=document.createElement('span');s.className='wd';s.style.setProperty('--i',i++);s.textContent=x;el.append(s)}})});
+$$('svg[data-star] polygon').forEach(p=>{const [n,r]=p.parentNode.dataset.star.split(',').map(Number);let s=[];for(let i=0;i<n*2;i++){const a=Math.PI*i/n,R=i%2?100*r:100;s.push((Math.sin(a)*R).toFixed(1)+','+(-Math.cos(a)*R).toFixed(1))}p.setAttribute('points',s.join(' '))});
+fit();update();window.claude?.hot?.ready?.();
+})();
+
+/* street frame: tilt toward the pointer, labels drift the other way */
+(()=>{const sc=document.getElementById('street');if(!sc)return;const ph=document.getElementById('st-ph');
+const hw=[...sc.querySelectorAll('.hw,.hwP')];let raf=0;
+sc.addEventListener('mousemove',e=>{if(+sc.dataset.b<2||matchMedia('(prefers-reduced-motion:reduce)').matches){ph.style.transform='';return}
+ const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;cancelAnimationFrame(raf);raf=requestAnimationFrame(()=>{
+ ph.style.transform=`perspective(1800px) rotateY(${x*6}deg) rotateX(${-y*5}deg)`;
+ hw.forEach((h,i)=>{const k=(i%3+1)*7;h.style.translate=`${-x*k}px ${-y*k}px`})})});
+sc.addEventListener('mouseleave',()=>{ph.style.transform='';hw.forEach(h=>h.style.translate='')});
+})();
+</script>
+</body></html>
